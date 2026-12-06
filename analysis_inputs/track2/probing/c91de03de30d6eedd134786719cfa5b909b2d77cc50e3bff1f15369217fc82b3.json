@@ -1,0 +1,3115 @@
+{
+  "contrast_papers": [
+    "PMC6187531"
+  ],
+  "steering_layer": 19,
+  "steering_sigma": 0.12052549421787262,
+  "observations": [
+    {
+      "condition": "standard",
+      "ending": "convergent",
+      "pair_id": "572099665997003a46b5229c56ab4aa9f5ad2c1713205895f1c3f37aec9ed9f9",
+      "paper_id": "PMC6392630",
+      "source": "human",
+      "l1": {
+        "0": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.04533201828598976,
+          "plain_projection_entropy": 11.901918549971146
+        },
+        "1": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.7458580136299133,
+          "plain_projection_entropy": 11.860820094021884
+        },
+        "2": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.48990872502326965,
+          "plain_projection_entropy": 11.800041869192412
+        },
+        "3": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.4200623333454132,
+          "plain_projection_entropy": 11.779575451937589
+        },
+        "4": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.24331682920455933,
+          "plain_projection_entropy": 11.741396632339015
+        },
+        "5": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.3286720812320709,
+          "plain_projection_entropy": 11.417398394960346
+        },
+        "6": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.011480728164315224,
+          "plain_projection_entropy": 11.165082983537154
+        },
+        "7": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.01608312875032425,
+          "plain_projection_entropy": 10.909863656939882
+        },
+        "8": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.016829507425427437,
+          "plain_projection_entropy": 10.782127409270316
+        },
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {},
+        "17": {},
+        "18": {},
+        "19": {},
+        "20": {},
+        "21": {},
+        "22": {},
+        "23": {},
+        "24": {},
+        "25": {},
+        "26": {},
+        "27": {}
+      },
+      "l2": {},
+      "l3": {
+        "0": {
+          "body_mass": 0.07814988493919373,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0053731841035187244
+        },
+        "1": {
+          "body_mass": 0.10774534940719604,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.022044485434889793
+        },
+        "2": {
+          "body_mass": 0.12786297500133514,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.027238400653004646
+        },
+        "3": {
+          "body_mass": 0.08927471190690994,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014174437150359154
+        },
+        "4": {
+          "body_mass": 0.06140892207622528,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01297767087817192
+        },
+        "5": {
+          "body_mass": 0.10105225443840027,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013790110126137733
+        },
+        "6": {
+          "body_mass": 0.06419122964143753,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0118755754083395
+        },
+        "7": {
+          "body_mass": 0.10664032399654388,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02134895697236061
+        },
+        "8": {
+          "body_mass": 0.11075885593891144,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01746414601802826
+        },
+        "9": {
+          "body_mass": 0.14143390953540802,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.019183361902832985
+        },
+        "10": {
+          "body_mass": 0.06959964334964752,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.008709298446774483
+        },
+        "11": {
+          "body_mass": 0.10611827671527863,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01239470299333334
+        },
+        "12": {
+          "body_mass": 0.12660162150859833,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01424569170922041
+        },
+        "13": {
+          "body_mass": 0.12733086943626404,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016409089788794518
+        },
+        "14": {
+          "body_mass": 0.1567431539297104,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017027735710144043
+        },
+        "15": {
+          "body_mass": 0.10989890992641449,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010432646609842777
+        },
+        "16": {
+          "body_mass": 0.14749521017074585,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010635691694915295
+        },
+        "17": {
+          "body_mass": 0.13415834307670593,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.007900859229266644
+        },
+        "18": {
+          "body_mass": 0.10400793701410294,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009325636550784111
+        },
+        "19": {
+          "body_mass": 0.15513722598552704,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014892968349158764
+        },
+        "20": {
+          "body_mass": 0.13795600831508636,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013917655684053898
+        },
+        "21": {
+          "body_mass": 0.14268474280834198,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0193922221660614
+        },
+        "22": {
+          "body_mass": 0.18201759457588196,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.027364304289221764
+        },
+        "23": {
+          "body_mass": 0.10246594250202179,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.021626554429531097
+        },
+        "24": {
+          "body_mass": 0.11224208772182465,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02320205420255661
+        },
+        "25": {
+          "body_mass": 0.10832256823778152,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01696852222084999
+        },
+        "26": {
+          "body_mass": 0.13637509942054749,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01580873690545559
+        },
+        "27": {
+          "body_mass": 0.18127018213272095,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.021894145756959915
+        }
+      }
+    },
+    {
+      "condition": "lexical_ban",
+      "ending": "convergent",
+      "pair_id": "572099665997003a46b5229c56ab4aa9f5ad2c1713205895f1c3f37aec9ed9f9",
+      "paper_id": "PMC6392630",
+      "source": "human",
+      "l1": {
+        "0": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.045421916991472244,
+          "plain_projection_entropy": 11.902232459097197
+        },
+        "1": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.7457610368728638,
+          "plain_projection_entropy": 11.862216198083127
+        },
+        "2": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.4901573061943054,
+          "plain_projection_entropy": 11.800702592098352
+        },
+        "3": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.41595005989074707,
+          "plain_projection_entropy": 11.779774821888317
+        },
+        "4": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.23893390595912933,
+          "plain_projection_entropy": 11.743986378294048
+        },
+        "5": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.3263881504535675,
+          "plain_projection_entropy": 11.41824454683246
+        },
+        "6": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.011635890230536461,
+          "plain_projection_entropy": 11.17416254679362
+        },
+        "7": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.016121840104460716,
+          "plain_projection_entropy": 10.919072220542214
+        },
+        "8": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.016810312867164612,
+          "plain_projection_entropy": 10.802598294344815
+        },
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {},
+        "17": {},
+        "18": {},
+        "19": {},
+        "20": {},
+        "21": {},
+        "22": {},
+        "23": {},
+        "24": {},
+        "25": {},
+        "26": {},
+        "27": {}
+      },
+      "l2": {},
+      "l3": {
+        "0": {
+          "body_mass": 0.07746197283267975,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0053186966106295586
+        },
+        "1": {
+          "body_mass": 0.10642920434474945,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.019000045955181122
+        },
+        "2": {
+          "body_mass": 0.12696008384227753,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.025504475459456444
+        },
+        "3": {
+          "body_mass": 0.08941837400197983,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013242221437394619
+        },
+        "4": {
+          "body_mass": 0.06133737042546272,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012108401395380497
+        },
+        "5": {
+          "body_mass": 0.10137980431318283,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013990843668580055
+        },
+        "6": {
+          "body_mass": 0.06329967826604843,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011095252819359303
+        },
+        "7": {
+          "body_mass": 0.10781864821910858,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.021510278806090355
+        },
+        "8": {
+          "body_mass": 0.1116422638297081,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01790732890367508
+        },
+        "9": {
+          "body_mass": 0.14289362728595734,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.018991462886333466
+        },
+        "10": {
+          "body_mass": 0.06923691183328629,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.00888626929372549
+        },
+        "11": {
+          "body_mass": 0.10674015432596207,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012268822640180588
+        },
+        "12": {
+          "body_mass": 0.12634840607643127,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01331797894090414
+        },
+        "13": {
+          "body_mass": 0.12787580490112305,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015816664323210716
+        },
+        "14": {
+          "body_mass": 0.1588394045829773,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016676394268870354
+        },
+        "15": {
+          "body_mass": 0.10925498604774475,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010202869772911072
+        },
+        "16": {
+          "body_mass": 0.14986352622509003,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010394072160124779
+        },
+        "17": {
+          "body_mass": 0.13391461968421936,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0076232124119997025
+        },
+        "18": {
+          "body_mass": 0.10337205231189728,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.008797282353043556
+        },
+        "19": {
+          "body_mass": 0.15398961305618286,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01533424947410822
+        },
+        "20": {
+          "body_mass": 0.13867683708667755,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013809019699692726
+        },
+        "21": {
+          "body_mass": 0.14263099431991577,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01952771656215191
+        },
+        "22": {
+          "body_mass": 0.18285433948040009,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.027663743123412132
+        },
+        "23": {
+          "body_mass": 0.10202360898256302,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02109048329293728
+        },
+        "24": {
+          "body_mass": 0.1117587685585022,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.023715857416391373
+        },
+        "25": {
+          "body_mass": 0.10830215364694595,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016871951520442963
+        },
+        "26": {
+          "body_mass": 0.13623379170894623,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015510001219809055
+        },
+        "27": {
+          "body_mass": 0.1793612837791443,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02297823503613472
+        }
+      }
+    },
+    {
+      "condition": "structural",
+      "ending": "convergent",
+      "pair_id": "572099665997003a46b5229c56ab4aa9f5ad2c1713205895f1c3f37aec9ed9f9",
+      "paper_id": "PMC6392630",
+      "source": "human",
+      "l1": {
+        "0": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.04560459032654762,
+          "plain_projection_entropy": 11.902487650784579
+        },
+        "1": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.7439915537834167,
+          "plain_projection_entropy": 11.864331921664151
+        },
+        "2": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.49066948890686035,
+          "plain_projection_entropy": 11.805554858121004
+        },
+        "3": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.4227573573589325,
+          "plain_projection_entropy": 11.781943910772151
+        },
+        "4": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.2396700382232666,
+          "plain_projection_entropy": 11.751997207872796
+        },
+        "5": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.3138267397880554,
+          "plain_projection_entropy": 11.417885757215096
+        },
+        "6": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.011650927364826202,
+          "plain_projection_entropy": 11.185709016973322
+        },
+        "7": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.01646415702998638,
+          "plain_projection_entropy": 10.949036066459888
+        },
+        "8": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.017013462260365486,
+          "plain_projection_entropy": 10.829123985406124
+        },
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {},
+        "17": {},
+        "18": {},
+        "19": {},
+        "20": {},
+        "21": {},
+        "22": {},
+        "23": {},
+        "24": {},
+        "25": {},
+        "26": {},
+        "27": {}
+      },
+      "l2": {},
+      "l3": {
+        "0": {
+          "body_mass": 0.07699201256036758,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.005264477338641882
+        },
+        "1": {
+          "body_mass": 0.10486877709627151,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01876910775899887
+        },
+        "2": {
+          "body_mass": 0.12408716976642609,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.023677755147218704
+        },
+        "3": {
+          "body_mass": 0.08670120686292648,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011991060338914394
+        },
+        "4": {
+          "body_mass": 0.060480400919914246,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011479965411126614
+        },
+        "5": {
+          "body_mass": 0.09962207823991776,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013289431110024452
+        },
+        "6": {
+          "body_mass": 0.06241051107645035,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010361927561461926
+        },
+        "7": {
+          "body_mass": 0.10658910125494003,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.019850263372063637
+        },
+        "8": {
+          "body_mass": 0.1123691275715828,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017293071374297142
+        },
+        "9": {
+          "body_mass": 0.14395971596240997,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01867842674255371
+        },
+        "10": {
+          "body_mass": 0.0673256516456604,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009097653441131115
+        },
+        "11": {
+          "body_mass": 0.10644929856061935,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012010357342660427
+        },
+        "12": {
+          "body_mass": 0.12574443221092224,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011970093473792076
+        },
+        "13": {
+          "body_mass": 0.13084447383880615,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015248756855726242
+        },
+        "14": {
+          "body_mass": 0.15544548630714417,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.019827499985694885
+        },
+        "15": {
+          "body_mass": 0.10880967974662781,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009521396830677986
+        },
+        "16": {
+          "body_mass": 0.14909155666828156,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01065601035952568
+        },
+        "17": {
+          "body_mass": 0.13269302248954773,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.007981118746101856
+        },
+        "18": {
+          "body_mass": 0.10339551419019699,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.008036172017455101
+        },
+        "19": {
+          "body_mass": 0.15145131945610046,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014720129780471325
+        },
+        "20": {
+          "body_mass": 0.13478998839855194,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0149840097874403
+        },
+        "21": {
+          "body_mass": 0.13869939744472504,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.021723052486777306
+        },
+        "22": {
+          "body_mass": 0.17539723217487335,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02904297411441803
+        },
+        "23": {
+          "body_mass": 0.09364326298236847,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02165219374001026
+        },
+        "24": {
+          "body_mass": 0.10388252139091492,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.024096397683024406
+        },
+        "25": {
+          "body_mass": 0.10141532868146896,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01679088920354843
+        },
+        "26": {
+          "body_mass": 0.12545214593410492,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015383759513497353
+        },
+        "27": {
+          "body_mass": 0.16198928654193878,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020726319402456284
+        }
+      }
+    },
+    {
+      "condition": "standard",
+      "ending": "convergent",
+      "pair_id": "572099665997003a46b5229c56ab4aa9f5ad2c1713205895f1c3f37aec9ed9f9",
+      "paper_id": "PMC6392630",
+      "source": "llm",
+      "l1": {
+        "0": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.0453452430665493,
+          "plain_projection_entropy": 11.903337594625112
+        },
+        "1": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.7470678687095642,
+          "plain_projection_entropy": 11.865969161729556
+        },
+        "2": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.49844780564308167,
+          "plain_projection_entropy": 11.804821078841751
+        },
+        "3": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.43935611844062805,
+          "plain_projection_entropy": 11.78397943522479
+        },
+        "4": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.25118488073349,
+          "plain_projection_entropy": 11.74490753380028
+        },
+        "5": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.3386182487010956,
+          "plain_projection_entropy": 11.44559595391557
+        },
+        "6": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.011848578229546547,
+          "plain_projection_entropy": 11.192360749115815
+        },
+        "7": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.016150375828146935,
+          "plain_projection_entropy": 10.937071052757469
+        },
+        "8": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.01659371703863144,
+          "plain_projection_entropy": 10.815324783325195
+        },
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {},
+        "17": {},
+        "18": {},
+        "19": {},
+        "20": {},
+        "21": {},
+        "22": {},
+        "23": {},
+        "24": {},
+        "25": {},
+        "26": {},
+        "27": {}
+      },
+      "l2": {},
+      "l3": {
+        "0": {
+          "body_mass": 0.08820436894893646,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0060525694862008095
+        },
+        "1": {
+          "body_mass": 0.12079738080501556,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02068718522787094
+        },
+        "2": {
+          "body_mass": 0.1464097797870636,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.028271105140447617
+        },
+        "3": {
+          "body_mass": 0.09777012467384338,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01321414951235056
+        },
+        "4": {
+          "body_mass": 0.05960358306765556,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011778402142226696
+        },
+        "5": {
+          "body_mass": 0.09646265208721161,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01115126721560955
+        },
+        "6": {
+          "body_mass": 0.06433074176311493,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01005478948354721
+        },
+        "7": {
+          "body_mass": 0.10847116261720657,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017260486260056496
+        },
+        "8": {
+          "body_mass": 0.11377511918544769,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01480721216648817
+        },
+        "9": {
+          "body_mass": 0.13468177616596222,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01870071142911911
+        },
+        "10": {
+          "body_mass": 0.06630957126617432,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.005613728426396847
+        },
+        "11": {
+          "body_mass": 0.09661831706762314,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009266342967748642
+        },
+        "12": {
+          "body_mass": 0.11360311508178711,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014236542396247387
+        },
+        "13": {
+          "body_mass": 0.11948089301586151,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014955319464206696
+        },
+        "14": {
+          "body_mass": 0.12914632260799408,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013638190925121307
+        },
+        "15": {
+          "body_mass": 0.09621795266866684,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009579624980688095
+        },
+        "16": {
+          "body_mass": 0.11898215115070343,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.007677718065679073
+        },
+        "17": {
+          "body_mass": 0.10912678390741348,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.00817677192389965
+        },
+        "18": {
+          "body_mass": 0.09087510406970978,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009533960372209549
+        },
+        "19": {
+          "body_mass": 0.14475499093532562,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011410505510866642
+        },
+        "20": {
+          "body_mass": 0.12259719520807266,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01249623205512762
+        },
+        "21": {
+          "body_mass": 0.1324315369129181,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01457294076681137
+        },
+        "22": {
+          "body_mass": 0.17597009241580963,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.021004239097237587
+        },
+        "23": {
+          "body_mass": 0.09797867387533188,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015145898796617985
+        },
+        "24": {
+          "body_mass": 0.10245846211910248,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015871429815888405
+        },
+        "25": {
+          "body_mass": 0.09777309745550156,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0112516013905406
+        },
+        "26": {
+          "body_mass": 0.12813100218772888,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010998438112437725
+        },
+        "27": {
+          "body_mass": 0.16954641044139862,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01679825782775879
+        }
+      }
+    },
+    {
+      "condition": "lexical_ban",
+      "ending": "convergent",
+      "pair_id": "572099665997003a46b5229c56ab4aa9f5ad2c1713205895f1c3f37aec9ed9f9",
+      "paper_id": "PMC6392630",
+      "source": "llm",
+      "l1": {
+        "0": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.04535309225320816,
+          "plain_projection_entropy": 11.903707117647738
+        },
+        "1": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.7468549013137817,
+          "plain_projection_entropy": 11.867340712933927
+        },
+        "2": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.4996868669986725,
+          "plain_projection_entropy": 11.805747438121486
+        },
+        "3": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.4368070065975189,
+          "plain_projection_entropy": 11.784424130981034
+        },
+        "4": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.24611301720142365,
+          "plain_projection_entropy": 11.748800206828761
+        },
+        "5": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.3318379521369934,
+          "plain_projection_entropy": 11.448755464038333
+        },
+        "6": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.012020492926239967,
+          "plain_projection_entropy": 11.2061360204542
+        },
+        "7": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.01617569848895073,
+          "plain_projection_entropy": 10.948562312770534
+        },
+        "8": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.016620110720396042,
+          "plain_projection_entropy": 10.840733309049863
+        },
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {},
+        "17": {},
+        "18": {},
+        "19": {},
+        "20": {},
+        "21": {},
+        "22": {},
+        "23": {},
+        "24": {},
+        "25": {},
+        "26": {},
+        "27": {}
+      },
+      "l2": {},
+      "l3": {
+        "0": {
+          "body_mass": 0.08736012876033783,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.005988145247101784
+        },
+        "1": {
+          "body_mass": 0.11917911469936371,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.018137741833925247
+        },
+        "2": {
+          "body_mass": 0.14445827901363373,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.026336045935750008
+        },
+        "3": {
+          "body_mass": 0.09769056737422943,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01215392630547285
+        },
+        "4": {
+          "body_mass": 0.061067134141922,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010938218794763088
+        },
+        "5": {
+          "body_mass": 0.0987454354763031,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011127493344247341
+        },
+        "6": {
+          "body_mass": 0.06328185647726059,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009371832013130188
+        },
+        "7": {
+          "body_mass": 0.10895995050668716,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017348818480968475
+        },
+        "8": {
+          "body_mass": 0.11367064714431763,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015406937338411808
+        },
+        "9": {
+          "body_mass": 0.134852796792984,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01844669133424759
+        },
+        "10": {
+          "body_mass": 0.06623199582099915,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.005506439134478569
+        },
+        "11": {
+          "body_mass": 0.09684482216835022,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009396611712872982
+        },
+        "12": {
+          "body_mass": 0.11276862770318985,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013044876977801323
+        },
+        "13": {
+          "body_mass": 0.11862137913703918,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014662773348391056
+        },
+        "14": {
+          "body_mass": 0.1310463845729828,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014056163839995861
+        },
+        "15": {
+          "body_mass": 0.0962328091263771,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009500374086201191
+        },
+        "16": {
+          "body_mass": 0.12524791061878204,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.007661344949156046
+        },
+        "17": {
+          "body_mass": 0.11296393722295761,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.008516578935086727
+        },
+        "18": {
+          "body_mass": 0.09299324452877045,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009374870918691158
+        },
+        "19": {
+          "body_mass": 0.14957670867443085,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012168432585895061
+        },
+        "20": {
+          "body_mass": 0.12465495616197586,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012766225263476372
+        },
+        "21": {
+          "body_mass": 0.13245472311973572,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0154814962297678
+        },
+        "22": {
+          "body_mass": 0.17272858321666718,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02204437181353569
+        },
+        "23": {
+          "body_mass": 0.09696534276008606,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015083648264408112
+        },
+        "24": {
+          "body_mass": 0.1013861745595932,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016011569648981094
+        },
+        "25": {
+          "body_mass": 0.09784536808729172,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011280086822807789
+        },
+        "26": {
+          "body_mass": 0.12605684995651245,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010773791000247002
+        },
+        "27": {
+          "body_mass": 0.16586661338806152,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01619766466319561
+        }
+      }
+    },
+    {
+      "condition": "structural",
+      "ending": "convergent",
+      "pair_id": "572099665997003a46b5229c56ab4aa9f5ad2c1713205895f1c3f37aec9ed9f9",
+      "paper_id": "PMC6392630",
+      "source": "llm",
+      "l1": {
+        "0": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.045552827417850494,
+          "plain_projection_entropy": 11.903894347113532
+        },
+        "1": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.745917558670044,
+          "plain_projection_entropy": 11.868952667390978
+        },
+        "2": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.4997100532054901,
+          "plain_projection_entropy": 11.810051879367313
+        },
+        "3": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.4454416334629059,
+          "plain_projection_entropy": 11.785334651534622
+        },
+        "4": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.24925707280635834,
+          "plain_projection_entropy": 11.754238270424509
+        },
+        "5": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.32461288571357727,
+          "plain_projection_entropy": 11.444210426227466
+        },
+        "6": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.012129277922213078,
+          "plain_projection_entropy": 11.213426106684917
+        },
+        "7": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.016663266345858574,
+          "plain_projection_entropy": 10.9739238958101
+        },
+        "8": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.0169140063226223,
+          "plain_projection_entropy": 10.851050141695383
+        },
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {},
+        "17": {},
+        "18": {},
+        "19": {},
+        "20": {},
+        "21": {},
+        "22": {},
+        "23": {},
+        "24": {},
+        "25": {},
+        "26": {},
+        "27": {}
+      },
+      "l2": {},
+      "l3": {
+        "0": {
+          "body_mass": 0.08644270151853561,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.005861389450728893
+        },
+        "1": {
+          "body_mass": 0.11703044176101685,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017651954665780067
+        },
+        "2": {
+          "body_mass": 0.13932619988918304,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.024361485615372658
+        },
+        "3": {
+          "body_mass": 0.09472915530204773,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011344593949615955
+        },
+        "4": {
+          "body_mass": 0.05915603041648865,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01038159430027008
+        },
+        "5": {
+          "body_mass": 0.09606243669986725,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01052073109894991
+        },
+        "6": {
+          "body_mass": 0.06267458200454712,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.00852446909993887
+        },
+        "7": {
+          "body_mass": 0.10855323076248169,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01593366079032421
+        },
+        "8": {
+          "body_mass": 0.11614951491355896,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014610536396503448
+        },
+        "9": {
+          "body_mass": 0.1375974416732788,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017979362979531288
+        },
+        "10": {
+          "body_mass": 0.06585133075714111,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.005545288790017366
+        },
+        "11": {
+          "body_mass": 0.09919623285531998,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009065400809049606
+        },
+        "12": {
+          "body_mass": 0.11591902375221252,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012073828838765621
+        },
+        "13": {
+          "body_mass": 0.12256212532520294,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013524569571018219
+        },
+        "14": {
+          "body_mass": 0.1336614340543747,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015517289750277996
+        },
+        "15": {
+          "body_mass": 0.09764093905687332,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.008286106400191784
+        },
+        "16": {
+          "body_mass": 0.12504491209983826,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.007195646874606609
+        },
+        "17": {
+          "body_mass": 0.11090495437383652,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.007257473189383745
+        },
+        "18": {
+          "body_mass": 0.09527470916509628,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.007815582677721977
+        },
+        "19": {
+          "body_mass": 0.15564094483852386,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011727724224328995
+        },
+        "20": {
+          "body_mass": 0.12471292167901993,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01287303026765585
+        },
+        "21": {
+          "body_mass": 0.13214758038520813,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01577264815568924
+        },
+        "22": {
+          "body_mass": 0.17260463535785675,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.021154889836907387
+        },
+        "23": {
+          "body_mass": 0.09314488619565964,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014490902423858643
+        },
+        "24": {
+          "body_mass": 0.09897702187299728,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01650797575712204
+        },
+        "25": {
+          "body_mass": 0.09500903636217117,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01062855962663889
+        },
+        "26": {
+          "body_mass": 0.1208004504442215,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010572304017841816
+        },
+        "27": {
+          "body_mass": 0.16193032264709473,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015611344948410988
+        }
+      }
+    },
+    {
+      "condition": "standard",
+      "ending": "convergent",
+      "pair_id": "d8d79eb75f473c48990c8e2361d5c1fddf056124bc35fe54d9f830965d74e014",
+      "paper_id": "PMC6449298",
+      "source": "human",
+      "l1": {
+        "0": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.04404178634285927,
+          "plain_projection_entropy": 11.906941270006113
+        },
+        "1": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.7551230788230896,
+          "plain_projection_entropy": 11.876752910942868
+        },
+        "2": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.527085542678833,
+          "plain_projection_entropy": 11.821403454089987
+        },
+        "3": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.4446601867675781,
+          "plain_projection_entropy": 11.812510009469657
+        },
+        "4": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.2581201195716858,
+          "plain_projection_entropy": 11.766792293252616
+        },
+        "5": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.41025590896606445,
+          "plain_projection_entropy": 11.47357848183862
+        },
+        "6": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.014436151832342148,
+          "plain_projection_entropy": 11.165072260231808
+        },
+        "7": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.016558559611439705,
+          "plain_projection_entropy": 11.063428480049659
+        },
+        "8": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.01641043648123741,
+          "plain_projection_entropy": 10.853378057479858
+        },
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {},
+        "17": {},
+        "18": {},
+        "19": {},
+        "20": {},
+        "21": {},
+        "22": {},
+        "23": {},
+        "24": {},
+        "25": {},
+        "26": {},
+        "27": {}
+      },
+      "l2": {},
+      "l3": {
+        "0": {
+          "body_mass": 0.10980527102947235,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.006952181458473206
+        },
+        "1": {
+          "body_mass": 0.14656174182891846,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017248131334781647
+        },
+        "2": {
+          "body_mass": 0.13101918995380402,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.025582702830433846
+        },
+        "3": {
+          "body_mass": 0.10467971116304398,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01790800131857395
+        },
+        "4": {
+          "body_mass": 0.07372385263442993,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009640715084969997
+        },
+        "5": {
+          "body_mass": 0.10449207574129105,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010100814513862133
+        },
+        "6": {
+          "body_mass": 0.08740513026714325,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.00799454003572464
+        },
+        "7": {
+          "body_mass": 0.1436154842376709,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.021156784147024155
+        },
+        "8": {
+          "body_mass": 0.12882587313652039,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012963457964360714
+        },
+        "9": {
+          "body_mass": 0.1949746459722519,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01748735085129738
+        },
+        "10": {
+          "body_mass": 0.08910451829433441,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.00877573061734438
+        },
+        "11": {
+          "body_mass": 0.13858531415462494,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01106313057243824
+        },
+        "12": {
+          "body_mass": 0.18088127672672272,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01676247827708721
+        },
+        "13": {
+          "body_mass": 0.20863960683345795,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01204013917595148
+        },
+        "14": {
+          "body_mass": 0.1847245991230011,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.00940976943820715
+        },
+        "15": {
+          "body_mass": 0.12002310156822205,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.006092345342040062
+        },
+        "16": {
+          "body_mass": 0.14655745029449463,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.008217886090278625
+        },
+        "17": {
+          "body_mass": 0.12811100482940674,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.008255763910710812
+        },
+        "18": {
+          "body_mass": 0.13832172751426697,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013600192964076996
+        },
+        "19": {
+          "body_mass": 0.175286203622818,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01491263136267662
+        },
+        "20": {
+          "body_mass": 0.17564424872398376,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016074959188699722
+        },
+        "21": {
+          "body_mass": 0.1759386956691742,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015970967710018158
+        },
+        "22": {
+          "body_mass": 0.2012106478214264,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017573107033967972
+        },
+        "23": {
+          "body_mass": 0.13611173629760742,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01916636899113655
+        },
+        "24": {
+          "body_mass": 0.13707709312438965,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020631009712815285
+        },
+        "25": {
+          "body_mass": 0.10840269178152084,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011967559345066547
+        },
+        "26": {
+          "body_mass": 0.1195404902100563,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014944668859243393
+        },
+        "27": {
+          "body_mass": 0.18555058538913727,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.031123805791139603
+        }
+      }
+    },
+    {
+      "condition": "lexical_ban",
+      "ending": "convergent",
+      "pair_id": "d8d79eb75f473c48990c8e2361d5c1fddf056124bc35fe54d9f830965d74e014",
+      "paper_id": "PMC6449298",
+      "source": "human",
+      "l1": {
+        "0": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.04419104754924774,
+          "plain_projection_entropy": 11.90713431917388
+        },
+        "1": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.7552766799926758,
+          "plain_projection_entropy": 11.877792489939722
+        },
+        "2": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.523976743221283,
+          "plain_projection_entropy": 11.821430387168094
+        },
+        "3": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.4364865720272064,
+          "plain_projection_entropy": 11.813631164616552
+        },
+        "4": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.2502002418041229,
+          "plain_projection_entropy": 11.771922925422931
+        },
+        "5": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.3978732228279114,
+          "plain_projection_entropy": 11.478583837377615
+        },
+        "6": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.014303500764071941,
+          "plain_projection_entropy": 11.17424266502775
+        },
+        "7": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.016466408967971802,
+          "plain_projection_entropy": 11.067545031679087
+        },
+        "8": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.01633557863533497,
+          "plain_projection_entropy": 10.872060163267728
+        },
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {},
+        "17": {},
+        "18": {},
+        "19": {},
+        "20": {},
+        "21": {},
+        "22": {},
+        "23": {},
+        "24": {},
+        "25": {},
+        "26": {},
+        "27": {}
+      },
+      "l2": {},
+      "l3": {
+        "0": {
+          "body_mass": 0.10851506143808365,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.006881968583911657
+        },
+        "1": {
+          "body_mass": 0.14495618641376495,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01614394225180149
+        },
+        "2": {
+          "body_mass": 0.12972958385944366,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02477567456662655
+        },
+        "3": {
+          "body_mass": 0.1042138859629631,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016623083502054214
+        },
+        "4": {
+          "body_mass": 0.0743502601981163,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.00896327756345272
+        },
+        "5": {
+          "body_mass": 0.10637478530406952,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010051561519503593
+        },
+        "6": {
+          "body_mass": 0.08740128576755524,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.007857422344386578
+        },
+        "7": {
+          "body_mass": 0.1450677365064621,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0213941503316164
+        },
+        "8": {
+          "body_mass": 0.12808436155319214,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013202504254877567
+        },
+        "9": {
+          "body_mass": 0.19607630372047424,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017857426777482033
+        },
+        "10": {
+          "body_mass": 0.0892750471830368,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.008906248025596142
+        },
+        "11": {
+          "body_mass": 0.1402110755443573,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011183747090399265
+        },
+        "12": {
+          "body_mass": 0.18259702622890472,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016974790021777153
+        },
+        "13": {
+          "body_mass": 0.21266330778598785,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012378997169435024
+        },
+        "14": {
+          "body_mass": 0.18981926143169403,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009561935439705849
+        },
+        "15": {
+          "body_mass": 0.12102878838777542,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.006347624585032463
+        },
+        "16": {
+          "body_mass": 0.15164536237716675,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.008485895581543446
+        },
+        "17": {
+          "body_mass": 0.12918785214424133,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.008356615900993347
+        },
+        "18": {
+          "body_mass": 0.1373705118894577,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01396801695227623
+        },
+        "19": {
+          "body_mass": 0.17953966557979584,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015165556222200394
+        },
+        "20": {
+          "body_mass": 0.17992883920669556,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016072561964392662
+        },
+        "21": {
+          "body_mass": 0.18180342018604279,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016053836792707443
+        },
+        "22": {
+          "body_mass": 0.20540735125541687,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016994362697005272
+        },
+        "23": {
+          "body_mass": 0.13785402476787567,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.018930548802018166
+        },
+        "24": {
+          "body_mass": 0.13867691159248352,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020340794697403908
+        },
+        "25": {
+          "body_mass": 0.10916928201913834,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011562488041818142
+        },
+        "26": {
+          "body_mass": 0.121550053358078,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01443793997168541
+        },
+        "27": {
+          "body_mass": 0.18555322289466858,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02979341149330139
+        }
+      }
+    },
+    {
+      "condition": "structural",
+      "ending": "convergent",
+      "pair_id": "d8d79eb75f473c48990c8e2361d5c1fddf056124bc35fe54d9f830965d74e014",
+      "paper_id": "PMC6449298",
+      "source": "human",
+      "l1": {
+        "0": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.04428865760564804,
+          "plain_projection_entropy": 11.90727057128117
+        },
+        "1": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.7548275589942932,
+          "plain_projection_entropy": 11.8788134024061
+        },
+        "2": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.5265116691589355,
+          "plain_projection_entropy": 11.82416217080478
+        },
+        "3": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.4467350244522095,
+          "plain_projection_entropy": 11.813341621694894
+        },
+        "4": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.2550930678844452,
+          "plain_projection_entropy": 11.772973640211697
+        },
+        "5": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.3984682261943817,
+          "plain_projection_entropy": 11.474815204225738
+        },
+        "6": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.01428370550274849,
+          "plain_projection_entropy": 11.171887590967376
+        },
+        "7": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.016744224354624748,
+          "plain_projection_entropy": 11.085542008794587
+        },
+        "8": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.0165358055382967,
+          "plain_projection_entropy": 10.903447603357248
+        },
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {},
+        "17": {},
+        "18": {},
+        "19": {},
+        "20": {},
+        "21": {},
+        "22": {},
+        "23": {},
+        "24": {},
+        "25": {},
+        "26": {},
+        "27": {}
+      },
+      "l2": {},
+      "l3": {
+        "0": {
+          "body_mass": 0.10831819474697113,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.006869044154882431
+        },
+        "1": {
+          "body_mass": 0.14342021942138672,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015644069761037827
+        },
+        "2": {
+          "body_mass": 0.12773635983467102,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0225826445966959
+        },
+        "3": {
+          "body_mass": 0.10256973654031754,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015154017135500908
+        },
+        "4": {
+          "body_mass": 0.07259915769100189,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.008133633062243462
+        },
+        "5": {
+          "body_mass": 0.10367365181446075,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0089974170550704
+        },
+        "6": {
+          "body_mass": 0.08634435385465622,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.006901331711560488
+        },
+        "7": {
+          "body_mass": 0.1436101496219635,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02098747156560421
+        },
+        "8": {
+          "body_mass": 0.12915728986263275,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012977791018784046
+        },
+        "9": {
+          "body_mass": 0.19785456359386444,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.018779408186674118
+        },
+        "10": {
+          "body_mass": 0.09049297124147415,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009282510727643967
+        },
+        "11": {
+          "body_mass": 0.14373016357421875,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011458777822554111
+        },
+        "12": {
+          "body_mass": 0.1847301572561264,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016761213541030884
+        },
+        "13": {
+          "body_mass": 0.22136108577251434,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013060000725090504
+        },
+        "14": {
+          "body_mass": 0.19620631635189056,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010297871194779873
+        },
+        "15": {
+          "body_mass": 0.12404555827379227,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.006714333780109882
+        },
+        "16": {
+          "body_mass": 0.1574714630842209,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009274255484342575
+        },
+        "17": {
+          "body_mass": 0.13297200202941895,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.008543644100427628
+        },
+        "18": {
+          "body_mass": 0.14176347851753235,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014926108531653881
+        },
+        "19": {
+          "body_mass": 0.18641196191310883,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016262095421552658
+        },
+        "20": {
+          "body_mass": 0.17623470723628998,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01775919273495674
+        },
+        "21": {
+          "body_mass": 0.18562208116054535,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017536107450723648
+        },
+        "22": {
+          "body_mass": 0.21078453958034515,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.018087640404701233
+        },
+        "23": {
+          "body_mass": 0.137563094496727,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01882174238562584
+        },
+        "24": {
+          "body_mass": 0.13746565580368042,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020491983741521835
+        },
+        "25": {
+          "body_mass": 0.10909457504749298,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010531719774007797
+        },
+        "26": {
+          "body_mass": 0.12071062624454498,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013498939573764801
+        },
+        "27": {
+          "body_mass": 0.18365603685379028,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.027570253238081932
+        }
+      }
+    },
+    {
+      "condition": "standard",
+      "ending": "convergent",
+      "pair_id": "d8d79eb75f473c48990c8e2361d5c1fddf056124bc35fe54d9f830965d74e014",
+      "paper_id": "PMC6449298",
+      "source": "llm",
+      "l1": {
+        "0": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.04339054971933365,
+          "plain_projection_entropy": 11.906199858222209
+        },
+        "1": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.7516428232192993,
+          "plain_projection_entropy": 11.871886316039753
+        },
+        "2": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.5221344232559204,
+          "plain_projection_entropy": 11.816854696318577
+        },
+        "3": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.4565735161304474,
+          "plain_projection_entropy": 11.803375817240683
+        },
+        "4": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.26772135496139526,
+          "plain_projection_entropy": 11.75679843526491
+        },
+        "5": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.43710124492645264,
+          "plain_projection_entropy": 11.483744124291649
+        },
+        "6": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.014133824035525322,
+          "plain_projection_entropy": 11.13936832589163
+        },
+        "7": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.01660366915166378,
+          "plain_projection_entropy": 11.031064933454486
+        },
+        "8": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.016378145664930344,
+          "plain_projection_entropy": 10.809450709204159
+        },
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {},
+        "17": {},
+        "18": {},
+        "19": {},
+        "20": {},
+        "21": {},
+        "22": {},
+        "23": {},
+        "24": {},
+        "25": {},
+        "26": {},
+        "27": {}
+      },
+      "l2": {},
+      "l3": {
+        "0": {
+          "body_mass": 0.14025820791721344,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0071310014463961124
+        },
+        "1": {
+          "body_mass": 0.15103398263454437,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.019666902720928192
+        },
+        "2": {
+          "body_mass": 0.14135943353176117,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.028315147385001183
+        },
+        "3": {
+          "body_mass": 0.10762722790241241,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.018512824550271034
+        },
+        "4": {
+          "body_mass": 0.07253444194793701,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010726535692811012
+        },
+        "5": {
+          "body_mass": 0.09908188879489899,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01022373791784048
+        },
+        "6": {
+          "body_mass": 0.09257245808839798,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.008122876286506653
+        },
+        "7": {
+          "body_mass": 0.14018912613391876,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02150074578821659
+        },
+        "8": {
+          "body_mass": 0.13764351606369019,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012157785706222057
+        },
+        "9": {
+          "body_mass": 0.19743476808071136,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016979653388261795
+        },
+        "10": {
+          "body_mass": 0.09791376441717148,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010370135307312012
+        },
+        "11": {
+          "body_mass": 0.16120028495788574,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012246334925293922
+        },
+        "12": {
+          "body_mass": 0.20011381804943085,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.019078604876995087
+        },
+        "13": {
+          "body_mass": 0.24574697017669678,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012690656818449497
+        },
+        "14": {
+          "body_mass": 0.21591712534427643,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011609767563641071
+        },
+        "15": {
+          "body_mass": 0.13771256804466248,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.006464219652116299
+        },
+        "16": {
+          "body_mass": 0.1596287041902542,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.006777099333703518
+        },
+        "17": {
+          "body_mass": 0.15817475318908691,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009047216735780239
+        },
+        "18": {
+          "body_mass": 0.16698749363422394,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015579537488520145
+        },
+        "19": {
+          "body_mass": 0.21497325599193573,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02026367001235485
+        },
+        "20": {
+          "body_mass": 0.19010217487812042,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.019149474799633026
+        },
+        "21": {
+          "body_mass": 0.18266309797763824,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.022166019305586815
+        },
+        "22": {
+          "body_mass": 0.20640207827091217,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020014755427837372
+        },
+        "23": {
+          "body_mass": 0.12256666272878647,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01956387609243393
+        },
+        "24": {
+          "body_mass": 0.12710820138454437,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020815810188651085
+        },
+        "25": {
+          "body_mass": 0.09495996683835983,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014133824035525322
+        },
+        "26": {
+          "body_mass": 0.09893761575222015,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012741376645863056
+        },
+        "27": {
+          "body_mass": 0.16127434372901917,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.026968374848365784
+        }
+      }
+    },
+    {
+      "condition": "lexical_ban",
+      "ending": "convergent",
+      "pair_id": "d8d79eb75f473c48990c8e2361d5c1fddf056124bc35fe54d9f830965d74e014",
+      "paper_id": "PMC6449298",
+      "source": "llm",
+      "l1": {
+        "0": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.04348992928862572,
+          "plain_projection_entropy": 11.906362206723209
+        },
+        "1": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.7520638704299927,
+          "plain_projection_entropy": 11.872716348495842
+        },
+        "2": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.5218716859817505,
+          "plain_projection_entropy": 11.816179539676003
+        },
+        "3": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.45126157999038696,
+          "plain_projection_entropy": 11.80298013194626
+        },
+        "4": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.26189619302749634,
+          "plain_projection_entropy": 11.759204586906613
+        },
+        "5": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.4294984042644501,
+          "plain_projection_entropy": 11.482766258884483
+        },
+        "6": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.013871623203158379,
+          "plain_projection_entropy": 11.142175499822052
+        },
+        "7": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.016353610903024673,
+          "plain_projection_entropy": 11.026938375732708
+        },
+        "8": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.016162289306521416,
+          "plain_projection_entropy": 10.823152157062657
+        },
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {},
+        "17": {},
+        "18": {},
+        "19": {},
+        "20": {},
+        "21": {},
+        "22": {},
+        "23": {},
+        "24": {},
+        "25": {},
+        "26": {},
+        "27": {}
+      },
+      "l2": {},
+      "l3": {
+        "0": {
+          "body_mass": 0.1387607455253601,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.007064123637974262
+        },
+        "1": {
+          "body_mass": 0.14996765553951263,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.018241744488477707
+        },
+        "2": {
+          "body_mass": 0.13964350521564484,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.026947472244501114
+        },
+        "3": {
+          "body_mass": 0.10802862048149109,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017155582085251808
+        },
+        "4": {
+          "body_mass": 0.07339296489953995,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01023813709616661
+        },
+        "5": {
+          "body_mass": 0.10110388696193695,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010330949909985065
+        },
+        "6": {
+          "body_mass": 0.09193548560142517,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.007740882225334644
+        },
+        "7": {
+          "body_mass": 0.1407981514930725,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.021439967676997185
+        },
+        "8": {
+          "body_mass": 0.13765546679496765,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012288255617022514
+        },
+        "9": {
+          "body_mass": 0.1963760256767273,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017431797459721565
+        },
+        "10": {
+          "body_mass": 0.09878351539373398,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010627557523548603
+        },
+        "11": {
+          "body_mass": 0.162092387676239,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012784576043486595
+        },
+        "12": {
+          "body_mass": 0.20071345567703247,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.019806845113635063
+        },
+        "13": {
+          "body_mass": 0.2442387342453003,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013082707300782204
+        },
+        "14": {
+          "body_mass": 0.21494218707084656,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012184356339275837
+        },
+        "15": {
+          "body_mass": 0.13682618737220764,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.006780365481972694
+        },
+        "16": {
+          "body_mass": 0.15756113827228546,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0072717564180493355
+        },
+        "17": {
+          "body_mass": 0.15812838077545166,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.00940614752471447
+        },
+        "18": {
+          "body_mass": 0.164754256606102,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016164666041731834
+        },
+        "19": {
+          "body_mass": 0.20961615443229675,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.021534282714128494
+        },
+        "20": {
+          "body_mass": 0.18881450593471527,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020177599042654037
+        },
+        "21": {
+          "body_mass": 0.18421503901481628,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.022361375391483307
+        },
+        "22": {
+          "body_mass": 0.21053268015384674,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.019610844552516937
+        },
+        "23": {
+          "body_mass": 0.12444333732128143,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0191691592335701
+        },
+        "24": {
+          "body_mass": 0.12963701784610748,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020583119243383408
+        },
+        "25": {
+          "body_mass": 0.09700048714876175,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013527030125260353
+        },
+        "26": {
+          "body_mass": 0.10038011521100998,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012246279045939445
+        },
+        "27": {
+          "body_mass": 0.1565539538860321,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0247196052223444
+        }
+      }
+    },
+    {
+      "condition": "structural",
+      "ending": "convergent",
+      "pair_id": "d8d79eb75f473c48990c8e2361d5c1fddf056124bc35fe54d9f830965d74e014",
+      "paper_id": "PMC6449298",
+      "source": "llm",
+      "l1": {
+        "0": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.04352065920829773,
+          "plain_projection_entropy": 11.906537154470811
+        },
+        "1": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.7517027854919434,
+          "plain_projection_entropy": 11.874365743896771
+        },
+        "2": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.5216102600097656,
+          "plain_projection_entropy": 11.819490387965816
+        },
+        "3": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.45739826560020447,
+          "plain_projection_entropy": 11.804207380948492
+        },
+        "4": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.26349392533302307,
+          "plain_projection_entropy": 11.76362260630433
+        },
+        "5": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.4239037036895752,
+          "plain_projection_entropy": 11.484075362693536
+        },
+        "6": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.01392589695751667,
+          "plain_projection_entropy": 11.146500287481317
+        },
+        "7": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.016589295119047165,
+          "plain_projection_entropy": 11.05100912443349
+        },
+        "8": {
+          "cliche_gate_sparsity": null,
+          "cliche_projection_entropy": null,
+          "plain_gate_sparsity": 0.016355594620108604,
+          "plain_projection_entropy": 10.867490786341994
+        },
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {},
+        "17": {},
+        "18": {},
+        "19": {},
+        "20": {},
+        "21": {},
+        "22": {},
+        "23": {},
+        "24": {},
+        "25": {},
+        "26": {},
+        "27": {}
+      },
+      "l2": {},
+      "l3": {
+        "0": {
+          "body_mass": 0.13862967491149902,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.007013393100351095
+        },
+        "1": {
+          "body_mass": 0.1487564742565155,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017930788919329643
+        },
+        "2": {
+          "body_mass": 0.13762585818767548,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02524598501622677
+        },
+        "3": {
+          "body_mass": 0.10645576566457748,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01620442233979702
+        },
+        "4": {
+          "body_mass": 0.07231795787811279,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009382614865899086
+        },
+        "5": {
+          "body_mass": 0.09946420788764954,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009534372016787529
+        },
+        "6": {
+          "body_mass": 0.09123875945806503,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.007118224166333675
+        },
+        "7": {
+          "body_mass": 0.140396386384964,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.021674323827028275
+        },
+        "8": {
+          "body_mass": 0.1385132372379303,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01195388101041317
+        },
+        "9": {
+          "body_mass": 0.19929970800876617,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01832474209368229
+        },
+        "10": {
+          "body_mass": 0.09820421040058136,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011243639513850212
+        },
+        "11": {
+          "body_mass": 0.16371403634548187,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013088737614452839
+        },
+        "12": {
+          "body_mass": 0.2022681087255478,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.019605785608291626
+        },
+        "13": {
+          "body_mass": 0.2517341673374176,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013845305889844894
+        },
+        "14": {
+          "body_mass": 0.22159819304943085,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012752116657793522
+        },
+        "15": {
+          "body_mass": 0.14146974682807922,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.007351268082857132
+        },
+        "16": {
+          "body_mass": 0.1655011773109436,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.00746149430051446
+        },
+        "17": {
+          "body_mass": 0.162640780210495,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.009589942172169685
+        },
+        "18": {
+          "body_mass": 0.16623373329639435,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01642530784010887
+        },
+        "19": {
+          "body_mass": 0.21719500422477722,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02071315050125122
+        },
+        "20": {
+          "body_mass": 0.18556371331214905,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01959582418203354
+        },
+        "21": {
+          "body_mass": 0.1840207427740097,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02136240340769291
+        },
+        "22": {
+          "body_mass": 0.20840424299240112,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.019002489745616913
+        },
+        "23": {
+          "body_mass": 0.12103357911109924,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017631499096751213
+        },
+        "24": {
+          "body_mass": 0.12421809136867523,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01969289220869541
+        },
+        "25": {
+          "body_mass": 0.09436143189668655,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.012254434637725353
+        },
+        "26": {
+          "body_mass": 0.09599282592535019,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011181490495800972
+        },
+        "27": {
+          "body_mass": 0.15490566194057465,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.023749075829982758
+        }
+      }
+    }
+  ],
+  "interventions": [
+    {
+      "paper_id": "PMC6392630",
+      "pair_id": "572099665997003a46b5229c56ab4aa9f5ad2c1713205895f1c3f37aec9ed9f9",
+      "sweep": [
+        {
+          "alpha": -1.0,
+          "dag_sink_in": 0.23155938373538154,
+          "gate0_pass": false,
+          "hollow_tail": false,
+          "empty_completion": false
+        },
+        {
+          "alpha": 0.0,
+          "dag_sink_in": 0.23155938373538154,
+          "gate0_pass": false,
+          "hollow_tail": false,
+          "empty_completion": false
+        },
+        {
+          "alpha": 1.0,
+          "dag_sink_in": 0.23155938373538154,
+          "gate0_pass": false,
+          "hollow_tail": false,
+          "empty_completion": false
+        },
+        {
+          "alpha": 2.0,
+          "dag_sink_in": 0.23155938373538154,
+          "gate0_pass": false,
+          "hollow_tail": false,
+          "empty_completion": false
+        }
+      ]
+    },
+    {
+      "paper_id": "PMC6449298",
+      "pair_id": "d8d79eb75f473c48990c8e2361d5c1fddf056124bc35fe54d9f830965d74e014",
+      "sweep": [
+        {
+          "alpha": -1.0,
+          "dag_sink_in": 0.0,
+          "gate0_pass": true,
+          "hollow_tail": false,
+          "empty_completion": false
+        },
+        {
+          "alpha": 0.0,
+          "dag_sink_in": 0.0,
+          "gate0_pass": true,
+          "hollow_tail": false,
+          "empty_completion": false
+        },
+        {
+          "alpha": 1.0,
+          "dag_sink_in": 0.0,
+          "gate0_pass": true,
+          "hollow_tail": false,
+          "empty_completion": false
+        },
+        {
+          "alpha": 2.0,
+          "dag_sink_in": 0.0,
+          "gate0_pass": true,
+          "hollow_tail": false,
+          "empty_completion": false
+        }
+      ]
+    }
+  ]
+}

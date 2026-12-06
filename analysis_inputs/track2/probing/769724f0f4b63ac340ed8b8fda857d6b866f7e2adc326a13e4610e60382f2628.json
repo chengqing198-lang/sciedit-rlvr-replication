@@ -1,0 +1,3955 @@
+{
+  "contrast_papers": [
+    "PMC6187531"
+  ],
+  "steering_layer": 27,
+  "steering_sigma": 0.052665825933218,
+  "observations": [
+    {
+      "condition": "standard",
+      "ending": "convergent",
+      "pair_id": "572099665997003a46b5229c56ab4aa9f5ad2c1713205895f1c3f37aec9ed9f9",
+      "paper_id": "PMC6392630",
+      "source": "human",
+      "l1": {
+        "0": {
+          "mean_entropy": 5.380661487579346,
+          "utilization_gini": 0.6945017576217651
+        },
+        "1": {
+          "mean_entropy": 5.4412922859191895,
+          "utilization_gini": 0.739875078201294
+        },
+        "2": {
+          "mean_entropy": 5.434378623962402,
+          "utilization_gini": 0.7435095310211182
+        },
+        "3": {
+          "mean_entropy": 5.422901630401611,
+          "utilization_gini": 0.7929825782775879
+        },
+        "4": {
+          "mean_entropy": 5.384773254394531,
+          "utilization_gini": 0.8030890822410583
+        },
+        "5": {
+          "mean_entropy": 5.446218967437744,
+          "utilization_gini": 0.7596642971038818
+        },
+        "6": {
+          "mean_entropy": 5.425266742706299,
+          "utilization_gini": 0.8701494336128235
+        },
+        "7": {
+          "mean_entropy": 5.390423774719238,
+          "utilization_gini": 0.8987092971801758
+        },
+        "8": {
+          "mean_entropy": 5.4406023025512695,
+          "utilization_gini": 0.7899008989334106
+        },
+        "9": {
+          "mean_entropy": 5.436785697937012,
+          "utilization_gini": 0.8331598043441772
+        },
+        "10": {
+          "mean_entropy": 5.419414043426514,
+          "utilization_gini": 0.8687583208084106
+        },
+        "11": {
+          "mean_entropy": 5.4371771812438965,
+          "utilization_gini": 0.8028218746185303
+        },
+        "12": {
+          "mean_entropy": 5.437018871307373,
+          "utilization_gini": 0.8024395704269409
+        },
+        "13": {
+          "mean_entropy": 5.427682399749756,
+          "utilization_gini": 0.7756900191307068
+        },
+        "14": {
+          "mean_entropy": 5.3658599853515625,
+          "utilization_gini": 0.6296340823173523
+        },
+        "15": {
+          "mean_entropy": 5.401669025421143,
+          "utilization_gini": 0.8622954487800598
+        },
+        "16": {
+          "mean_entropy": 5.388357162475586,
+          "utilization_gini": 0.8522258400917053
+        },
+        "17": {
+          "mean_entropy": 5.417726993560791,
+          "utilization_gini": 0.8111917972564697
+        },
+        "18": {
+          "mean_entropy": 5.334582805633545,
+          "utilization_gini": 0.7404739260673523
+        },
+        "19": {
+          "mean_entropy": 5.380282402038574,
+          "utilization_gini": 0.9045732617378235
+        },
+        "20": {
+          "mean_entropy": 5.378117561340332,
+          "utilization_gini": 0.8740741014480591
+        },
+        "21": {
+          "mean_entropy": 5.404058456420898,
+          "utilization_gini": 0.785824179649353
+        },
+        "22": {
+          "mean_entropy": 5.383613109588623,
+          "utilization_gini": 0.8430129885673523
+        },
+        "23": {
+          "mean_entropy": 5.352530002593994,
+          "utilization_gini": 0.818000078201294
+        },
+        "24": {
+          "mean_entropy": 5.3639984130859375,
+          "utilization_gini": 0.8972398042678833
+        },
+        "25": {
+          "mean_entropy": 5.34639310836792,
+          "utilization_gini": 0.8581497073173523
+        },
+        "26": {
+          "mean_entropy": 5.284445762634277,
+          "utilization_gini": 0.8474443554878235
+        },
+        "27": {
+          "mean_entropy": 5.352640628814697,
+          "utilization_gini": 0.8450766801834106
+        },
+        "28": {
+          "mean_entropy": 5.311031818389893,
+          "utilization_gini": 0.8354446291923523
+        },
+        "29": {
+          "mean_entropy": 5.280375957489014,
+          "utilization_gini": 0.8440217971801758
+        },
+        "30": {
+          "mean_entropy": 5.3304572105407715,
+          "utilization_gini": 0.7700517773628235
+        },
+        "31": {
+          "mean_entropy": 5.318202972412109,
+          "utilization_gini": 0.8688918948173523
+        },
+        "32": {
+          "mean_entropy": 5.3406171798706055,
+          "utilization_gini": 0.8427780270576477
+        },
+        "33": {
+          "mean_entropy": 5.329864978790283,
+          "utilization_gini": 0.8177282810211182
+        },
+        "34": {
+          "mean_entropy": 5.371074199676514,
+          "utilization_gini": 0.7997770309448242
+        },
+        "35": {
+          "mean_entropy": 5.327178955078125,
+          "utilization_gini": 0.8020572066307068
+        },
+        "36": {
+          "mean_entropy": 5.376456260681152,
+          "utilization_gini": 0.7781176567077637
+        },
+        "37": {
+          "mean_entropy": 5.327329158782959,
+          "utilization_gini": 0.8320634961128235
+        },
+        "38": {
+          "mean_entropy": 5.27923059463501,
+          "utilization_gini": 0.7845159769058228
+        },
+        "39": {
+          "mean_entropy": 5.256505489349365,
+          "utilization_gini": 0.747199296951294
+        }
+      },
+      "l2": {
+        "0": {
+          "temporal_variance": 0.02413047105073929
+        },
+        "1": {
+          "temporal_variance": 0.013877270743250847
+        },
+        "2": {
+          "temporal_variance": 0.00967164896428585
+        },
+        "4": {
+          "temporal_variance": 0.02240060083568096
+        },
+        "5": {
+          "temporal_variance": 0.014840653166174889
+        },
+        "6": {
+          "temporal_variance": 0.007313549984246492
+        },
+        "8": {
+          "temporal_variance": 0.012349450960755348
+        },
+        "9": {
+          "temporal_variance": 0.015710825100541115
+        },
+        "10": {
+          "temporal_variance": 0.0041084373369812965
+        },
+        "12": {
+          "temporal_variance": 0.006293182726949453
+        },
+        "13": {
+          "temporal_variance": 0.008849762380123138
+        },
+        "14": {
+          "temporal_variance": 0.0057247718796133995
+        },
+        "16": {
+          "temporal_variance": 0.0016244688304141164
+        },
+        "17": {
+          "temporal_variance": 0.006403273902833462
+        },
+        "18": {
+          "temporal_variance": 0.003951486200094223
+        },
+        "20": {
+          "temporal_variance": 0.0009967265650629997
+        },
+        "21": {
+          "temporal_variance": 0.004656627774238586
+        },
+        "22": {
+          "temporal_variance": 0.0070085893385112286
+        },
+        "24": {
+          "temporal_variance": 0.0026934093330055475
+        },
+        "25": {
+          "temporal_variance": 0.009865346364676952
+        },
+        "26": {
+          "temporal_variance": 0.013798268511891365
+        },
+        "28": {
+          "temporal_variance": 0.009595122188329697
+        },
+        "29": {
+          "temporal_variance": 0.018574543297290802
+        },
+        "30": {
+          "temporal_variance": 0.0036938264966011047
+        },
+        "32": {
+          "temporal_variance": 0.01637929491698742
+        },
+        "33": {
+          "temporal_variance": 0.01401794608682394
+        },
+        "34": {
+          "temporal_variance": 0.009281845763325691
+        },
+        "36": {
+          "temporal_variance": 0.0002203861513407901
+        },
+        "37": {
+          "temporal_variance": 0.022293884307146072
+        },
+        "38": {
+          "temporal_variance": 0.016635403037071228
+        }
+      },
+      "l3": {
+        "3": {
+          "body_mass": 0.23135918378829956,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.029197409749031067
+        },
+        "7": {
+          "body_mass": 0.23651626706123352,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03381917253136635
+        },
+        "11": {
+          "body_mass": 0.2560071349143982,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.023797154426574707
+        },
+        "15": {
+          "body_mass": 0.2414848804473877,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03728237375617027
+        },
+        "19": {
+          "body_mass": 0.2756956219673157,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.04039986431598663
+        },
+        "23": {
+          "body_mass": 0.2470512092113495,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.027625294402241707
+        },
+        "27": {
+          "body_mass": 0.2139335572719574,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.034837014973163605
+        },
+        "31": {
+          "body_mass": 0.25916409492492676,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.046423815190792084
+        },
+        "35": {
+          "body_mass": 0.2531479299068451,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.04895145446062088
+        },
+        "39": {
+          "body_mass": 0.17461463809013367,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01882035657763481
+        }
+      }
+    },
+    {
+      "condition": "lexical_ban",
+      "ending": "convergent",
+      "pair_id": "572099665997003a46b5229c56ab4aa9f5ad2c1713205895f1c3f37aec9ed9f9",
+      "paper_id": "PMC6392630",
+      "source": "human",
+      "l1": {
+        "0": {
+          "mean_entropy": 5.3812360763549805,
+          "utilization_gini": 0.6858416795730591
+        },
+        "1": {
+          "mean_entropy": 5.4420881271362305,
+          "utilization_gini": 0.7373645901679993
+        },
+        "2": {
+          "mean_entropy": 5.434176445007324,
+          "utilization_gini": 0.7407134175300598
+        },
+        "3": {
+          "mean_entropy": 5.422772407531738,
+          "utilization_gini": 0.7953963279724121
+        },
+        "4": {
+          "mean_entropy": 5.387242794036865,
+          "utilization_gini": 0.8026008009910583
+        },
+        "5": {
+          "mean_entropy": 5.446132183074951,
+          "utilization_gini": 0.7550302147865295
+        },
+        "6": {
+          "mean_entropy": 5.4268879890441895,
+          "utilization_gini": 0.869320273399353
+        },
+        "7": {
+          "mean_entropy": 5.392273426055908,
+          "utilization_gini": 0.8961573243141174
+        },
+        "8": {
+          "mean_entropy": 5.441364288330078,
+          "utilization_gini": 0.7891085743904114
+        },
+        "9": {
+          "mean_entropy": 5.437201976776123,
+          "utilization_gini": 0.8350530862808228
+        },
+        "10": {
+          "mean_entropy": 5.420260906219482,
+          "utilization_gini": 0.8703198432922363
+        },
+        "11": {
+          "mean_entropy": 5.438429355621338,
+          "utilization_gini": 0.7997540235519409
+        },
+        "12": {
+          "mean_entropy": 5.439043045043945,
+          "utilization_gini": 0.7926371097564697
+        },
+        "13": {
+          "mean_entropy": 5.429351806640625,
+          "utilization_gini": 0.7574117183685303
+        },
+        "14": {
+          "mean_entropy": 5.365417003631592,
+          "utilization_gini": 0.6261838674545288
+        },
+        "15": {
+          "mean_entropy": 5.397976875305176,
+          "utilization_gini": 0.8662109375
+        },
+        "16": {
+          "mean_entropy": 5.3847174644470215,
+          "utilization_gini": 0.8573435544967651
+        },
+        "17": {
+          "mean_entropy": 5.417792797088623,
+          "utilization_gini": 0.7991183400154114
+        },
+        "18": {
+          "mean_entropy": 5.338443279266357,
+          "utilization_gini": 0.7249272465705872
+        },
+        "19": {
+          "mean_entropy": 5.3780012130737305,
+          "utilization_gini": 0.9088802933692932
+        },
+        "20": {
+          "mean_entropy": 5.377468585968018,
+          "utilization_gini": 0.8726000785827637
+        },
+        "21": {
+          "mean_entropy": 5.403317451477051,
+          "utilization_gini": 0.7886341214179993
+        },
+        "22": {
+          "mean_entropy": 5.386684894561768,
+          "utilization_gini": 0.8286731839179993
+        },
+        "23": {
+          "mean_entropy": 5.358579158782959,
+          "utilization_gini": 0.8183870315551758
+        },
+        "24": {
+          "mean_entropy": 5.359632968902588,
+          "utilization_gini": 0.9016067385673523
+        },
+        "25": {
+          "mean_entropy": 5.350737571716309,
+          "utilization_gini": 0.8556438088417053
+        },
+        "26": {
+          "mean_entropy": 5.296709060668945,
+          "utilization_gini": 0.8376741409301758
+        },
+        "27": {
+          "mean_entropy": 5.3557844161987305,
+          "utilization_gini": 0.8401938676834106
+        },
+        "28": {
+          "mean_entropy": 5.313549041748047,
+          "utilization_gini": 0.8313034176826477
+        },
+        "29": {
+          "mean_entropy": 5.285521030426025,
+          "utilization_gini": 0.8509222269058228
+        },
+        "30": {
+          "mean_entropy": 5.3377203941345215,
+          "utilization_gini": 0.7784308791160583
+        },
+        "31": {
+          "mean_entropy": 5.318599700927734,
+          "utilization_gini": 0.8628758788108826
+        },
+        "32": {
+          "mean_entropy": 5.343364238739014,
+          "utilization_gini": 0.8484946489334106
+        },
+        "33": {
+          "mean_entropy": 5.339202404022217,
+          "utilization_gini": 0.8210403323173523
+        },
+        "34": {
+          "mean_entropy": 5.3729939460754395,
+          "utilization_gini": 0.7984365820884705
+        },
+        "35": {
+          "mean_entropy": 5.331382751464844,
+          "utilization_gini": 0.8024579882621765
+        },
+        "36": {
+          "mean_entropy": 5.3803229331970215,
+          "utilization_gini": 0.7767771482467651
+        },
+        "37": {
+          "mean_entropy": 5.334449768066406,
+          "utilization_gini": 0.8408064842224121
+        },
+        "38": {
+          "mean_entropy": 5.289039134979248,
+          "utilization_gini": 0.7826181054115295
+        },
+        "39": {
+          "mean_entropy": 5.263223171234131,
+          "utilization_gini": 0.7544544339179993
+        }
+      },
+      "l2": {
+        "0": {
+          "temporal_variance": 0.02413047105073929
+        },
+        "1": {
+          "temporal_variance": 0.013923119753599167
+        },
+        "2": {
+          "temporal_variance": 0.009739680215716362
+        },
+        "4": {
+          "temporal_variance": 0.02263847179710865
+        },
+        "5": {
+          "temporal_variance": 0.015406420454382896
+        },
+        "6": {
+          "temporal_variance": 0.00756240077316761
+        },
+        "8": {
+          "temporal_variance": 0.01255680713802576
+        },
+        "9": {
+          "temporal_variance": 0.015877826139330864
+        },
+        "10": {
+          "temporal_variance": 0.003979772329330444
+        },
+        "12": {
+          "temporal_variance": 0.0062452079728245735
+        },
+        "13": {
+          "temporal_variance": 0.008470971137285233
+        },
+        "14": {
+          "temporal_variance": 0.005652023945003748
+        },
+        "16": {
+          "temporal_variance": 0.0016470608534291387
+        },
+        "17": {
+          "temporal_variance": 0.006561233662068844
+        },
+        "18": {
+          "temporal_variance": 0.003944221884012222
+        },
+        "20": {
+          "temporal_variance": 0.001050119404681027
+        },
+        "21": {
+          "temporal_variance": 0.004729168955236673
+        },
+        "22": {
+          "temporal_variance": 0.0069175176322460175
+        },
+        "24": {
+          "temporal_variance": 0.0029182997532188892
+        },
+        "25": {
+          "temporal_variance": 0.009919962845742702
+        },
+        "26": {
+          "temporal_variance": 0.01378921139985323
+        },
+        "28": {
+          "temporal_variance": 0.00907488539814949
+        },
+        "29": {
+          "temporal_variance": 0.017535202205181122
+        },
+        "30": {
+          "temporal_variance": 0.003632429987192154
+        },
+        "32": {
+          "temporal_variance": 0.016112398356199265
+        },
+        "33": {
+          "temporal_variance": 0.01359080895781517
+        },
+        "34": {
+          "temporal_variance": 0.009466282092034817
+        },
+        "36": {
+          "temporal_variance": 0.00019970523135270923
+        },
+        "37": {
+          "temporal_variance": 0.02174207754433155
+        },
+        "38": {
+          "temporal_variance": 0.016583966091275215
+        }
+      },
+      "l3": {
+        "3": {
+          "body_mass": 0.2326846718788147,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.028753286227583885
+        },
+        "7": {
+          "body_mass": 0.23764820396900177,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03332577645778656
+        },
+        "11": {
+          "body_mass": 0.25540030002593994,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.024715755134820938
+        },
+        "15": {
+          "body_mass": 0.24401120841503143,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03984741121530533
+        },
+        "19": {
+          "body_mass": 0.26647964119911194,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03936081379652023
+        },
+        "23": {
+          "body_mass": 0.22962313890457153,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.029627572745084763
+        },
+        "27": {
+          "body_mass": 0.2150920033454895,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03577401116490364
+        },
+        "31": {
+          "body_mass": 0.2458406686782837,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.04897031933069229
+        },
+        "35": {
+          "body_mass": 0.2463732361793518,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0475706085562706
+        },
+        "39": {
+          "body_mass": 0.17003819346427917,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.018090585246682167
+        }
+      }
+    },
+    {
+      "condition": "structural",
+      "ending": "convergent",
+      "pair_id": "572099665997003a46b5229c56ab4aa9f5ad2c1713205895f1c3f37aec9ed9f9",
+      "paper_id": "PMC6392630",
+      "source": "human",
+      "l1": {
+        "0": {
+          "mean_entropy": 5.381025314331055,
+          "utilization_gini": 0.6829580664634705
+        },
+        "1": {
+          "mean_entropy": 5.4419450759887695,
+          "utilization_gini": 0.7324817776679993
+        },
+        "2": {
+          "mean_entropy": 5.437757968902588,
+          "utilization_gini": 0.752685546875
+        },
+        "3": {
+          "mean_entropy": 5.424789905548096,
+          "utilization_gini": 0.7960090041160583
+        },
+        "4": {
+          "mean_entropy": 5.383869647979736,
+          "utilization_gini": 0.8106021285057068
+        },
+        "5": {
+          "mean_entropy": 5.4473724365234375,
+          "utilization_gini": 0.7448868751525879
+        },
+        "6": {
+          "mean_entropy": 5.4253058433532715,
+          "utilization_gini": 0.8638432621955872
+        },
+        "7": {
+          "mean_entropy": 5.390111446380615,
+          "utilization_gini": 0.8919700980186462
+        },
+        "8": {
+          "mean_entropy": 5.440989017486572,
+          "utilization_gini": 0.7968473434448242
+        },
+        "9": {
+          "mean_entropy": 5.435924530029297,
+          "utilization_gini": 0.8307828903198242
+        },
+        "10": {
+          "mean_entropy": 5.418253421783447,
+          "utilization_gini": 0.8562380075454712
+        },
+        "11": {
+          "mean_entropy": 5.438294887542725,
+          "utilization_gini": 0.7984411716461182
+        },
+        "12": {
+          "mean_entropy": 5.442410469055176,
+          "utilization_gini": 0.7830511331558228
+        },
+        "13": {
+          "mean_entropy": 5.4314117431640625,
+          "utilization_gini": 0.7346652150154114
+        },
+        "14": {
+          "mean_entropy": 5.365865707397461,
+          "utilization_gini": 0.6317253708839417
+        },
+        "15": {
+          "mean_entropy": 5.392080783843994,
+          "utilization_gini": 0.862060546875
+        },
+        "16": {
+          "mean_entropy": 5.3837809562683105,
+          "utilization_gini": 0.8411566019058228
+        },
+        "17": {
+          "mean_entropy": 5.4148030281066895,
+          "utilization_gini": 0.7862756252288818
+        },
+        "18": {
+          "mean_entropy": 5.338582992553711,
+          "utilization_gini": 0.7163776755332947
+        },
+        "19": {
+          "mean_entropy": 5.372758865356445,
+          "utilization_gini": 0.910953164100647
+        },
+        "20": {
+          "mean_entropy": 5.372259616851807,
+          "utilization_gini": 0.865414023399353
+        },
+        "21": {
+          "mean_entropy": 5.39899206161499,
+          "utilization_gini": 0.7893250584602356
+        },
+        "22": {
+          "mean_entropy": 5.387272834777832,
+          "utilization_gini": 0.8084924221038818
+        },
+        "23": {
+          "mean_entropy": 5.359158515930176,
+          "utilization_gini": 0.809261679649353
+        },
+        "24": {
+          "mean_entropy": 5.364234924316406,
+          "utilization_gini": 0.8977788090705872
+        },
+        "25": {
+          "mean_entropy": 5.347512245178223,
+          "utilization_gini": 0.8414974808692932
+        },
+        "26": {
+          "mean_entropy": 5.306280136108398,
+          "utilization_gini": 0.8222195506095886
+        },
+        "27": {
+          "mean_entropy": 5.349173069000244,
+          "utilization_gini": 0.8415757417678833
+        },
+        "28": {
+          "mean_entropy": 5.312241077423096,
+          "utilization_gini": 0.831183671951294
+        },
+        "29": {
+          "mean_entropy": 5.281520843505859,
+          "utilization_gini": 0.8462835550308228
+        },
+        "30": {
+          "mean_entropy": 5.340764999389648,
+          "utilization_gini": 0.7726175785064697
+        },
+        "31": {
+          "mean_entropy": 5.314736366271973,
+          "utilization_gini": 0.8645572066307068
+        },
+        "32": {
+          "mean_entropy": 5.341358661651611,
+          "utilization_gini": 0.8496784567832947
+        },
+        "33": {
+          "mean_entropy": 5.3341965675354,
+          "utilization_gini": 0.8219477534294128
+        },
+        "34": {
+          "mean_entropy": 5.369913578033447,
+          "utilization_gini": 0.8018499612808228
+        },
+        "35": {
+          "mean_entropy": 5.33047342300415,
+          "utilization_gini": 0.7965847849845886
+        },
+        "36": {
+          "mean_entropy": 5.3796281814575195,
+          "utilization_gini": 0.7698122262954712
+        },
+        "37": {
+          "mean_entropy": 5.34025764465332,
+          "utilization_gini": 0.825568437576294
+        },
+        "38": {
+          "mean_entropy": 5.293276309967041,
+          "utilization_gini": 0.77490234375
+        },
+        "39": {
+          "mean_entropy": 5.266844749450684,
+          "utilization_gini": 0.7397046089172363
+        }
+      },
+      "l2": {
+        "0": {
+          "temporal_variance": 0.02413047105073929
+        },
+        "1": {
+          "temporal_variance": 0.01398895587772131
+        },
+        "2": {
+          "temporal_variance": 0.00966125912964344
+        },
+        "4": {
+          "temporal_variance": 0.02109929360449314
+        },
+        "5": {
+          "temporal_variance": 0.014123095199465752
+        },
+        "6": {
+          "temporal_variance": 0.006563076749444008
+        },
+        "8": {
+          "temporal_variance": 0.011416131630539894
+        },
+        "9": {
+          "temporal_variance": 0.01377751026302576
+        },
+        "10": {
+          "temporal_variance": 0.0033152387477457523
+        },
+        "12": {
+          "temporal_variance": 0.005187958013266325
+        },
+        "13": {
+          "temporal_variance": 0.006834934465587139
+        },
+        "14": {
+          "temporal_variance": 0.004814545623958111
+        },
+        "16": {
+          "temporal_variance": 0.0013099010102450848
+        },
+        "17": {
+          "temporal_variance": 0.005623213946819305
+        },
+        "18": {
+          "temporal_variance": 0.003451458178460598
+        },
+        "20": {
+          "temporal_variance": 0.0008542764117009938
+        },
+        "21": {
+          "temporal_variance": 0.003954258747398853
+        },
+        "22": {
+          "temporal_variance": 0.005955723114311695
+        },
+        "24": {
+          "temporal_variance": 0.002529974328354001
+        },
+        "25": {
+          "temporal_variance": 0.009375527501106262
+        },
+        "26": {
+          "temporal_variance": 0.013076367788016796
+        },
+        "28": {
+          "temporal_variance": 0.008424889296293259
+        },
+        "29": {
+          "temporal_variance": 0.017369616776704788
+        },
+        "30": {
+          "temporal_variance": 0.0031664881389588118
+        },
+        "32": {
+          "temporal_variance": 0.016220374032855034
+        },
+        "33": {
+          "temporal_variance": 0.013709893450140953
+        },
+        "34": {
+          "temporal_variance": 0.008966071531176567
+        },
+        "36": {
+          "temporal_variance": 0.00019790722581092268
+        },
+        "37": {
+          "temporal_variance": 0.02334798127412796
+        },
+        "38": {
+          "temporal_variance": 0.015651317313313484
+        }
+      },
+      "l3": {
+        "3": {
+          "body_mass": 0.23620902001857758,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02660692110657692
+        },
+        "7": {
+          "body_mass": 0.23458445072174072,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0293315127491951
+        },
+        "11": {
+          "body_mass": 0.2616029977798462,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.023231176659464836
+        },
+        "15": {
+          "body_mass": 0.24113762378692627,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0358441136777401
+        },
+        "19": {
+          "body_mass": 0.25777357816696167,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03987642750144005
+        },
+        "23": {
+          "body_mass": 0.23205240070819855,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.022940823808312416
+        },
+        "27": {
+          "body_mass": 0.22380919754505157,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.029794372618198395
+        },
+        "31": {
+          "body_mass": 0.2568967342376709,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03774164617061615
+        },
+        "35": {
+          "body_mass": 0.25356265902519226,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03856528177857399
+        },
+        "39": {
+          "body_mass": 0.17844751477241516,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01653181202709675
+        }
+      }
+    },
+    {
+      "condition": "standard",
+      "ending": "convergent",
+      "pair_id": "572099665997003a46b5229c56ab4aa9f5ad2c1713205895f1c3f37aec9ed9f9",
+      "paper_id": "PMC6392630",
+      "source": "llm",
+      "l1": {
+        "0": {
+          "mean_entropy": 5.380586624145508,
+          "utilization_gini": 0.6942125558853149
+        },
+        "1": {
+          "mean_entropy": 5.439937114715576,
+          "utilization_gini": 0.7657843232154846
+        },
+        "2": {
+          "mean_entropy": 5.437103748321533,
+          "utilization_gini": 0.72696852684021
+        },
+        "3": {
+          "mean_entropy": 5.4203572273254395,
+          "utilization_gini": 0.7994397878646851
+        },
+        "4": {
+          "mean_entropy": 5.387937068939209,
+          "utilization_gini": 0.8086040019989014
+        },
+        "5": {
+          "mean_entropy": 5.444612979888916,
+          "utilization_gini": 0.7607113718986511
+        },
+        "6": {
+          "mean_entropy": 5.421976566314697,
+          "utilization_gini": 0.86857008934021
+        },
+        "7": {
+          "mean_entropy": 5.390302658081055,
+          "utilization_gini": 0.8924496173858643
+        },
+        "8": {
+          "mean_entropy": 5.439974308013916,
+          "utilization_gini": 0.793498158454895
+        },
+        "9": {
+          "mean_entropy": 5.434844970703125,
+          "utilization_gini": 0.8338609933853149
+        },
+        "10": {
+          "mean_entropy": 5.419403076171875,
+          "utilization_gini": 0.8744346499443054
+        },
+        "11": {
+          "mean_entropy": 5.433584213256836,
+          "utilization_gini": 0.8146998286247253
+        },
+        "12": {
+          "mean_entropy": 5.435714244842529,
+          "utilization_gini": 0.8030582070350647
+        },
+        "13": {
+          "mean_entropy": 5.428035736083984,
+          "utilization_gini": 0.7802940011024475
+        },
+        "14": {
+          "mean_entropy": 5.362601280212402,
+          "utilization_gini": 0.6221782565116882
+        },
+        "15": {
+          "mean_entropy": 5.394406318664551,
+          "utilization_gini": 0.8674187660217285
+        },
+        "16": {
+          "mean_entropy": 5.384392261505127,
+          "utilization_gini": 0.8567177057266235
+        },
+        "17": {
+          "mean_entropy": 5.415535926818848,
+          "utilization_gini": 0.8076428771018982
+        },
+        "18": {
+          "mean_entropy": 5.334892272949219,
+          "utilization_gini": 0.7166632413864136
+        },
+        "19": {
+          "mean_entropy": 5.36773157119751,
+          "utilization_gini": 0.9155324697494507
+        },
+        "20": {
+          "mean_entropy": 5.3646626472473145,
+          "utilization_gini": 0.8842927813529968
+        },
+        "21": {
+          "mean_entropy": 5.399559497833252,
+          "utilization_gini": 0.800976574420929
+        },
+        "22": {
+          "mean_entropy": 5.381954193115234,
+          "utilization_gini": 0.8449887037277222
+        },
+        "23": {
+          "mean_entropy": 5.345848083496094,
+          "utilization_gini": 0.8291940689086914
+        },
+        "24": {
+          "mean_entropy": 5.358160495758057,
+          "utilization_gini": 0.9009457230567932
+        },
+        "25": {
+          "mean_entropy": 5.335910320281982,
+          "utilization_gini": 0.8664268255233765
+        },
+        "26": {
+          "mean_entropy": 5.282507419586182,
+          "utilization_gini": 0.8487098813056946
+        },
+        "27": {
+          "mean_entropy": 5.34607458114624,
+          "utilization_gini": 0.8433182835578918
+        },
+        "28": {
+          "mean_entropy": 5.305877685546875,
+          "utilization_gini": 0.8370682597160339
+        },
+        "29": {
+          "mean_entropy": 5.270847797393799,
+          "utilization_gini": 0.8528937101364136
+        },
+        "30": {
+          "mean_entropy": 5.321779251098633,
+          "utilization_gini": 0.7804636359214783
+        },
+        "31": {
+          "mean_entropy": 5.308670520782471,
+          "utilization_gini": 0.8699938058853149
+        },
+        "32": {
+          "mean_entropy": 5.333428382873535,
+          "utilization_gini": 0.8492187261581421
+        },
+        "33": {
+          "mean_entropy": 5.326919078826904,
+          "utilization_gini": 0.8257092833518982
+        },
+        "34": {
+          "mean_entropy": 5.361079692840576,
+          "utilization_gini": 0.817130982875824
+        },
+        "35": {
+          "mean_entropy": 5.321536064147949,
+          "utilization_gini": 0.8155221939086914
+        },
+        "36": {
+          "mean_entropy": 5.371463298797607,
+          "utilization_gini": 0.7828124761581421
+        },
+        "37": {
+          "mean_entropy": 5.329184532165527,
+          "utilization_gini": 0.8291940689086914
+        },
+        "38": {
+          "mean_entropy": 5.281214237213135,
+          "utilization_gini": 0.7847347855567932
+        },
+        "39": {
+          "mean_entropy": 5.260251522064209,
+          "utilization_gini": 0.7464227080345154
+        }
+      },
+      "l2": {
+        "0": {
+          "temporal_variance": 0.024090759456157684
+        },
+        "1": {
+          "temporal_variance": 0.014673914760351181
+        },
+        "2": {
+          "temporal_variance": 0.010564515367150307
+        },
+        "4": {
+          "temporal_variance": 0.024434799328446388
+        },
+        "5": {
+          "temporal_variance": 0.017119809985160828
+        },
+        "6": {
+          "temporal_variance": 0.007901433855295181
+        },
+        "8": {
+          "temporal_variance": 0.013460054993629456
+        },
+        "9": {
+          "temporal_variance": 0.016370508819818497
+        },
+        "10": {
+          "temporal_variance": 0.0045100548304617405
+        },
+        "12": {
+          "temporal_variance": 0.006588662974536419
+        },
+        "13": {
+          "temporal_variance": 0.01014837995171547
+        },
+        "14": {
+          "temporal_variance": 0.006209232844412327
+        },
+        "16": {
+          "temporal_variance": 0.0017978046089410782
+        },
+        "17": {
+          "temporal_variance": 0.006680144462734461
+        },
+        "18": {
+          "temporal_variance": 0.0038299374282360077
+        },
+        "20": {
+          "temporal_variance": 0.0010001992341130972
+        },
+        "21": {
+          "temporal_variance": 0.005053522530943155
+        },
+        "22": {
+          "temporal_variance": 0.007385050877928734
+        },
+        "24": {
+          "temporal_variance": 0.0028650041203945875
+        },
+        "25": {
+          "temporal_variance": 0.0099572679027915
+        },
+        "26": {
+          "temporal_variance": 0.014193772338330746
+        },
+        "28": {
+          "temporal_variance": 0.010075990110635757
+        },
+        "29": {
+          "temporal_variance": 0.017365919426083565
+        },
+        "30": {
+          "temporal_variance": 0.003794625401496887
+        },
+        "32": {
+          "temporal_variance": 0.017586102709174156
+        },
+        "33": {
+          "temporal_variance": 0.013739937916398048
+        },
+        "34": {
+          "temporal_variance": 0.009853878058493137
+        },
+        "36": {
+          "temporal_variance": 0.00019455539586488158
+        },
+        "37": {
+          "temporal_variance": 0.023066172376275063
+        },
+        "38": {
+          "temporal_variance": 0.016492199152708054
+        }
+      },
+      "l3": {
+        "3": {
+          "body_mass": 0.24615933001041412,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02120787464082241
+        },
+        "7": {
+          "body_mass": 0.2330966293811798,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020333973690867424
+        },
+        "11": {
+          "body_mass": 0.24565532803535461,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.029810529202222824
+        },
+        "15": {
+          "body_mass": 0.20949551463127136,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.049252502620220184
+        },
+        "19": {
+          "body_mass": 0.21460559964179993,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0506734699010849
+        },
+        "23": {
+          "body_mass": 0.2366052269935608,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01838143728673458
+        },
+        "27": {
+          "body_mass": 0.21965241432189941,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02002473548054695
+        },
+        "31": {
+          "body_mass": 0.22760555148124695,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03682003915309906
+        },
+        "35": {
+          "body_mass": 0.2285800725221634,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02702789008617401
+        },
+        "39": {
+          "body_mass": 0.16596278548240662,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011366384103894234
+        }
+      }
+    },
+    {
+      "condition": "lexical_ban",
+      "ending": "convergent",
+      "pair_id": "572099665997003a46b5229c56ab4aa9f5ad2c1713205895f1c3f37aec9ed9f9",
+      "paper_id": "PMC6392630",
+      "source": "llm",
+      "l1": {
+        "0": {
+          "mean_entropy": 5.381176471710205,
+          "utilization_gini": 0.6853309869766235
+        },
+        "1": {
+          "mean_entropy": 5.4408464431762695,
+          "utilization_gini": 0.7630499601364136
+        },
+        "2": {
+          "mean_entropy": 5.436585426330566,
+          "utilization_gini": 0.7302682995796204
+        },
+        "3": {
+          "mean_entropy": 5.42033576965332,
+          "utilization_gini": 0.8021073341369629
+        },
+        "4": {
+          "mean_entropy": 5.38989782333374,
+          "utilization_gini": 0.8075966238975525
+        },
+        "5": {
+          "mean_entropy": 5.44468355178833,
+          "utilization_gini": 0.7524105906486511
+        },
+        "6": {
+          "mean_entropy": 5.423398017883301,
+          "utilization_gini": 0.8677939772605896
+        },
+        "7": {
+          "mean_entropy": 5.392443656921387,
+          "utilization_gini": 0.8945672512054443
+        },
+        "8": {
+          "mean_entropy": 5.440774440765381,
+          "utilization_gini": 0.7890625
+        },
+        "9": {
+          "mean_entropy": 5.435425758361816,
+          "utilization_gini": 0.8353258371353149
+        },
+        "10": {
+          "mean_entropy": 5.4201340675354,
+          "utilization_gini": 0.8701737523078918
+        },
+        "11": {
+          "mean_entropy": 5.434854507446289,
+          "utilization_gini": 0.8126438856124878
+        },
+        "12": {
+          "mean_entropy": 5.437742233276367,
+          "utilization_gini": 0.79305100440979
+        },
+        "13": {
+          "mean_entropy": 5.4297590255737305,
+          "utilization_gini": 0.7686317563056946
+        },
+        "14": {
+          "mean_entropy": 5.362344741821289,
+          "utilization_gini": 0.6191200613975525
+        },
+        "15": {
+          "mean_entropy": 5.3908371925354,
+          "utilization_gini": 0.868205189704895
+        },
+        "16": {
+          "mean_entropy": 5.382726669311523,
+          "utilization_gini": 0.8484323620796204
+        },
+        "17": {
+          "mean_entropy": 5.415630340576172,
+          "utilization_gini": 0.7950246930122375
+        },
+        "18": {
+          "mean_entropy": 5.335955619812012,
+          "utilization_gini": 0.7042403221130371
+        },
+        "19": {
+          "mean_entropy": 5.3662309646606445,
+          "utilization_gini": 0.9176860451698303
+        },
+        "20": {
+          "mean_entropy": 5.363657474517822,
+          "utilization_gini": 0.8875616788864136
+        },
+        "21": {
+          "mean_entropy": 5.398638725280762,
+          "utilization_gini": 0.7988898158073425
+        },
+        "22": {
+          "mean_entropy": 5.384918212890625,
+          "utilization_gini": 0.8301809430122375
+        },
+        "23": {
+          "mean_entropy": 5.350721836090088,
+          "utilization_gini": 0.8195261359214783
+        },
+        "24": {
+          "mean_entropy": 5.35692024230957,
+          "utilization_gini": 0.9074835777282715
+        },
+        "25": {
+          "mean_entropy": 5.339508056640625,
+          "utilization_gini": 0.8642732501029968
+        },
+        "26": {
+          "mean_entropy": 5.289102554321289,
+          "utilization_gini": 0.833773672580719
+        },
+        "27": {
+          "mean_entropy": 5.3500494956970215,
+          "utilization_gini": 0.8416581153869629
+        },
+        "28": {
+          "mean_entropy": 5.311495780944824,
+          "utilization_gini": 0.8288856744766235
+        },
+        "29": {
+          "mean_entropy": 5.27903413772583,
+          "utilization_gini": 0.8505242466926575
+        },
+        "30": {
+          "mean_entropy": 5.329844951629639,
+          "utilization_gini": 0.7845497727394104
+        },
+        "31": {
+          "mean_entropy": 5.312243938446045,
+          "utilization_gini": 0.8769685626029968
+        },
+        "32": {
+          "mean_entropy": 5.337236404418945,
+          "utilization_gini": 0.8521381616592407
+        },
+        "33": {
+          "mean_entropy": 5.3343400955200195,
+          "utilization_gini": 0.8258017897605896
+        },
+        "34": {
+          "mean_entropy": 5.365181922912598,
+          "utilization_gini": 0.8199424147605896
+        },
+        "35": {
+          "mean_entropy": 5.326168060302734,
+          "utilization_gini": 0.8082545399665833
+        },
+        "36": {
+          "mean_entropy": 5.375119686126709,
+          "utilization_gini": 0.7851819396018982
+        },
+        "37": {
+          "mean_entropy": 5.336735725402832,
+          "utilization_gini": 0.8282226324081421
+        },
+        "38": {
+          "mean_entropy": 5.290009498596191,
+          "utilization_gini": 0.7833881378173828
+        },
+        "39": {
+          "mean_entropy": 5.266898155212402,
+          "utilization_gini": 0.7403628826141357
+        }
+      },
+      "l2": {
+        "0": {
+          "temporal_variance": 0.024090759456157684
+        },
+        "1": {
+          "temporal_variance": 0.014724275097250938
+        },
+        "2": {
+          "temporal_variance": 0.010593697428703308
+        },
+        "4": {
+          "temporal_variance": 0.0244826041162014
+        },
+        "5": {
+          "temporal_variance": 0.01758708246052265
+        },
+        "6": {
+          "temporal_variance": 0.008144693449139595
+        },
+        "8": {
+          "temporal_variance": 0.013590473681688309
+        },
+        "9": {
+          "temporal_variance": 0.01637629047036171
+        },
+        "10": {
+          "temporal_variance": 0.004377204924821854
+        },
+        "12": {
+          "temporal_variance": 0.006500433199107647
+        },
+        "13": {
+          "temporal_variance": 0.009508456103503704
+        },
+        "14": {
+          "temporal_variance": 0.006097706966102123
+        },
+        "16": {
+          "temporal_variance": 0.001814765390008688
+        },
+        "17": {
+          "temporal_variance": 0.006889500189572573
+        },
+        "18": {
+          "temporal_variance": 0.0038328669033944607
+        },
+        "20": {
+          "temporal_variance": 0.0009718702058307827
+        },
+        "21": {
+          "temporal_variance": 0.005229094997048378
+        },
+        "22": {
+          "temporal_variance": 0.007318232208490372
+        },
+        "24": {
+          "temporal_variance": 0.0031463573686778545
+        },
+        "25": {
+          "temporal_variance": 0.010031407698988914
+        },
+        "26": {
+          "temporal_variance": 0.014370929449796677
+        },
+        "28": {
+          "temporal_variance": 0.009800494648516178
+        },
+        "29": {
+          "temporal_variance": 0.017193768173456192
+        },
+        "30": {
+          "temporal_variance": 0.0036692183930426836
+        },
+        "32": {
+          "temporal_variance": 0.01734255999326706
+        },
+        "33": {
+          "temporal_variance": 0.013962281867861748
+        },
+        "34": {
+          "temporal_variance": 0.010131379589438438
+        },
+        "36": {
+          "temporal_variance": 0.00019042525673285127
+        },
+        "37": {
+          "temporal_variance": 0.023128150030970573
+        },
+        "38": {
+          "temporal_variance": 0.016678811982274055
+        }
+      },
+      "l3": {
+        "3": {
+          "body_mass": 0.24571797251701355,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02133261412382126
+        },
+        "7": {
+          "body_mass": 0.23298008739948273,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02092103846371174
+        },
+        "11": {
+          "body_mass": 0.25030773878097534,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03021194040775299
+        },
+        "15": {
+          "body_mass": 0.210139662027359,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.053382568061351776
+        },
+        "19": {
+          "body_mass": 0.2243271917104721,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.06201430410146713
+        },
+        "23": {
+          "body_mass": 0.23291462659835815,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020470626652240753
+        },
+        "27": {
+          "body_mass": 0.22684860229492188,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.018420672044157982
+        },
+        "31": {
+          "body_mass": 0.22625192999839783,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03711993992328644
+        },
+        "35": {
+          "body_mass": 0.2353845238685608,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.029199961572885513
+        },
+        "39": {
+          "body_mass": 0.16732463240623474,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.011231907643377781
+        }
+      }
+    },
+    {
+      "condition": "structural",
+      "ending": "convergent",
+      "pair_id": "572099665997003a46b5229c56ab4aa9f5ad2c1713205895f1c3f37aec9ed9f9",
+      "paper_id": "PMC6392630",
+      "source": "llm",
+      "l1": {
+        "0": {
+          "mean_entropy": 5.380965232849121,
+          "utilization_gini": 0.6861019730567932
+        },
+        "1": {
+          "mean_entropy": 5.440341472625732,
+          "utilization_gini": 0.7642681002616882
+        },
+        "2": {
+          "mean_entropy": 5.440042018890381,
+          "utilization_gini": 0.7421926259994507
+        },
+        "3": {
+          "mean_entropy": 5.421804428100586,
+          "utilization_gini": 0.8120836615562439
+        },
+        "4": {
+          "mean_entropy": 5.385803699493408,
+          "utilization_gini": 0.8154553771018982
+        },
+        "5": {
+          "mean_entropy": 5.446105480194092,
+          "utilization_gini": 0.7524979710578918
+        },
+        "6": {
+          "mean_entropy": 5.422310829162598,
+          "utilization_gini": 0.865511953830719
+        },
+        "7": {
+          "mean_entropy": 5.389320373535156,
+          "utilization_gini": 0.8855623006820679
+        },
+        "8": {
+          "mean_entropy": 5.440528869628906,
+          "utilization_gini": 0.7893092036247253
+        },
+        "9": {
+          "mean_entropy": 5.434106826782227,
+          "utilization_gini": 0.8330695033073425
+        },
+        "10": {
+          "mean_entropy": 5.418937683105469,
+          "utilization_gini": 0.8580232262611389
+        },
+        "11": {
+          "mean_entropy": 5.43538761138916,
+          "utilization_gini": 0.8068976402282715
+        },
+        "12": {
+          "mean_entropy": 5.440643310546875,
+          "utilization_gini": 0.7906917929649353
+        },
+        "13": {
+          "mean_entropy": 5.431390285491943,
+          "utilization_gini": 0.7374126315116882
+        },
+        "14": {
+          "mean_entropy": 5.362536430358887,
+          "utilization_gini": 0.62345290184021
+        },
+        "15": {
+          "mean_entropy": 5.383388519287109,
+          "utilization_gini": 0.8685855269432068
+        },
+        "16": {
+          "mean_entropy": 5.379064083099365,
+          "utilization_gini": 0.8450606465339661
+        },
+        "17": {
+          "mean_entropy": 5.41208028793335,
+          "utilization_gini": 0.7841539978981018
+        },
+        "18": {
+          "mean_entropy": 5.336131572723389,
+          "utilization_gini": 0.7031866908073425
+        },
+        "19": {
+          "mean_entropy": 5.358088970184326,
+          "utilization_gini": 0.9193307757377625
+        },
+        "20": {
+          "mean_entropy": 5.355230808258057,
+          "utilization_gini": 0.8788805603981018
+        },
+        "21": {
+          "mean_entropy": 5.397249698638916,
+          "utilization_gini": 0.7911749482154846
+        },
+        "22": {
+          "mean_entropy": 5.386116981506348,
+          "utilization_gini": 0.8178042769432068
+        },
+        "23": {
+          "mean_entropy": 5.351903438568115,
+          "utilization_gini": 0.8120168447494507
+        },
+        "24": {
+          "mean_entropy": 5.357349395751953,
+          "utilization_gini": 0.8955129384994507
+        },
+        "25": {
+          "mean_entropy": 5.334536075592041,
+          "utilization_gini": 0.8590101003646851
+        },
+        "26": {
+          "mean_entropy": 5.296067714691162,
+          "utilization_gini": 0.8146227598190308
+        },
+        "27": {
+          "mean_entropy": 5.3411054611206055,
+          "utilization_gini": 0.8410670161247253
+        },
+        "28": {
+          "mean_entropy": 5.302036285400391,
+          "utilization_gini": 0.8317074179649353
+        },
+        "29": {
+          "mean_entropy": 5.272329330444336,
+          "utilization_gini": 0.8432977199554443
+        },
+        "30": {
+          "mean_entropy": 5.324651718139648,
+          "utilization_gini": 0.770466685295105
+        },
+        "31": {
+          "mean_entropy": 5.3065900802612305,
+          "utilization_gini": 0.8607164621353149
+        },
+        "32": {
+          "mean_entropy": 5.335020542144775,
+          "utilization_gini": 0.8460732102394104
+        },
+        "33": {
+          "mean_entropy": 5.318007469177246,
+          "utilization_gini": 0.8227230906486511
+        },
+        "34": {
+          "mean_entropy": 5.364283561706543,
+          "utilization_gini": 0.8056383728981018
+        },
+        "35": {
+          "mean_entropy": 5.3247785568237305,
+          "utilization_gini": 0.7955900430679321
+        },
+        "36": {
+          "mean_entropy": 5.377499103546143,
+          "utilization_gini": 0.7714535593986511
+        },
+        "37": {
+          "mean_entropy": 5.341368675231934,
+          "utilization_gini": 0.8219007253646851
+        },
+        "38": {
+          "mean_entropy": 5.293903827667236,
+          "utilization_gini": 0.7701223492622375
+        },
+        "39": {
+          "mean_entropy": 5.268796920776367,
+          "utilization_gini": 0.7348581552505493
+        }
+      },
+      "l2": {
+        "0": {
+          "temporal_variance": 0.024090759456157684
+        },
+        "1": {
+          "temporal_variance": 0.014778457581996918
+        },
+        "2": {
+          "temporal_variance": 0.01059868186712265
+        },
+        "4": {
+          "temporal_variance": 0.022959798574447632
+        },
+        "5": {
+          "temporal_variance": 0.01649504341185093
+        },
+        "6": {
+          "temporal_variance": 0.0071624694392085075
+        },
+        "8": {
+          "temporal_variance": 0.01264564786106348
+        },
+        "9": {
+          "temporal_variance": 0.014421104453504086
+        },
+        "10": {
+          "temporal_variance": 0.003751003183424473
+        },
+        "12": {
+          "temporal_variance": 0.0054862359538674355
+        },
+        "13": {
+          "temporal_variance": 0.00795723870396614
+        },
+        "14": {
+          "temporal_variance": 0.005004767794162035
+        },
+        "16": {
+          "temporal_variance": 0.001453814678825438
+        },
+        "17": {
+          "temporal_variance": 0.005908787250518799
+        },
+        "18": {
+          "temporal_variance": 0.0033951823133975267
+        },
+        "20": {
+          "temporal_variance": 0.000857209728565067
+        },
+        "21": {
+          "temporal_variance": 0.004346033092588186
+        },
+        "22": {
+          "temporal_variance": 0.006444447673857212
+        },
+        "24": {
+          "temporal_variance": 0.0025725597515702248
+        },
+        "25": {
+          "temporal_variance": 0.00935511663556099
+        },
+        "26": {
+          "temporal_variance": 0.013915377669036388
+        },
+        "28": {
+          "temporal_variance": 0.009646762162446976
+        },
+        "29": {
+          "temporal_variance": 0.017493825405836105
+        },
+        "30": {
+          "temporal_variance": 0.0034024491906166077
+        },
+        "32": {
+          "temporal_variance": 0.01716715097427368
+        },
+        "33": {
+          "temporal_variance": 0.013978038914501667
+        },
+        "34": {
+          "temporal_variance": 0.009859297424554825
+        },
+        "36": {
+          "temporal_variance": 0.00019294624507892877
+        },
+        "37": {
+          "temporal_variance": 0.023731332272291183
+        },
+        "38": {
+          "temporal_variance": 0.01579654961824417
+        }
+      },
+      "l3": {
+        "3": {
+          "body_mass": 0.24784603714942932,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020388275384902954
+        },
+        "7": {
+          "body_mass": 0.23636490106582642,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01970374956727028
+        },
+        "11": {
+          "body_mass": 0.2522526979446411,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.029168732464313507
+        },
+        "15": {
+          "body_mass": 0.2128782421350479,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.046534255146980286
+        },
+        "19": {
+          "body_mass": 0.2037883698940277,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.05923423916101456
+        },
+        "23": {
+          "body_mass": 0.23850436508655548,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.023385105654597282
+        },
+        "27": {
+          "body_mass": 0.2239820957183838,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.021587666124105453
+        },
+        "31": {
+          "body_mass": 0.22130686044692993,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03990393504500389
+        },
+        "35": {
+          "body_mass": 0.21266476809978485,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.025490812957286835
+        },
+        "39": {
+          "body_mass": 0.17699187994003296,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.010616030544042587
+        }
+      }
+    },
+    {
+      "condition": "standard",
+      "ending": "convergent",
+      "pair_id": "d8d79eb75f473c48990c8e2361d5c1fddf056124bc35fe54d9f830965d74e014",
+      "paper_id": "PMC6449298",
+      "source": "human",
+      "l1": {
+        "0": {
+          "mean_entropy": 5.376067161560059,
+          "utilization_gini": 0.6863405704498291
+        },
+        "1": {
+          "mean_entropy": 5.435074806213379,
+          "utilization_gini": 0.6964836120605469
+        },
+        "2": {
+          "mean_entropy": 5.43689489364624,
+          "utilization_gini": 0.7450160384178162
+        },
+        "3": {
+          "mean_entropy": 5.429682731628418,
+          "utilization_gini": 0.7966532111167908
+        },
+        "4": {
+          "mean_entropy": 5.390016078948975,
+          "utilization_gini": 0.7597500681877136
+        },
+        "5": {
+          "mean_entropy": 5.444746494293213,
+          "utilization_gini": 0.7442651391029358
+        },
+        "6": {
+          "mean_entropy": 5.410566806793213,
+          "utilization_gini": 0.8260901570320129
+        },
+        "7": {
+          "mean_entropy": 5.401944637298584,
+          "utilization_gini": 0.861798882484436
+        },
+        "8": {
+          "mean_entropy": 5.437863826751709,
+          "utilization_gini": 0.8066367506980896
+        },
+        "9": {
+          "mean_entropy": 5.448696136474609,
+          "utilization_gini": 0.7864168286323547
+        },
+        "10": {
+          "mean_entropy": 5.41091251373291,
+          "utilization_gini": 0.862545907497406
+        },
+        "11": {
+          "mean_entropy": 5.4346442222595215,
+          "utilization_gini": 0.8099321722984314
+        },
+        "12": {
+          "mean_entropy": 5.440104007720947,
+          "utilization_gini": 0.8175695538520813
+        },
+        "13": {
+          "mean_entropy": 5.414384841918945,
+          "utilization_gini": 0.8182543516159058
+        },
+        "14": {
+          "mean_entropy": 5.348329544067383,
+          "utilization_gini": 0.6350496411323547
+        },
+        "15": {
+          "mean_entropy": 5.3804168701171875,
+          "utilization_gini": 0.8467691540718079
+        },
+        "16": {
+          "mean_entropy": 5.390574932098389,
+          "utilization_gini": 0.8549707531929016
+        },
+        "17": {
+          "mean_entropy": 5.407163619995117,
+          "utilization_gini": 0.7879614233970642
+        },
+        "18": {
+          "mean_entropy": 5.310709476470947,
+          "utilization_gini": 0.6943086981773376
+        },
+        "19": {
+          "mean_entropy": 5.3417229652404785,
+          "utilization_gini": 0.9034059047698975
+        },
+        "20": {
+          "mean_entropy": 5.373321533203125,
+          "utilization_gini": 0.8867926597595215
+        },
+        "21": {
+          "mean_entropy": 5.375060558319092,
+          "utilization_gini": 0.8021001815795898
+        },
+        "22": {
+          "mean_entropy": 5.362123966217041,
+          "utilization_gini": 0.8377661108970642
+        },
+        "23": {
+          "mean_entropy": 5.338388919830322,
+          "utilization_gini": 0.8495938181877136
+        },
+        "24": {
+          "mean_entropy": 5.3737688064575195,
+          "utilization_gini": 0.8613747954368591
+        },
+        "25": {
+          "mean_entropy": 5.357424736022949,
+          "utilization_gini": 0.8229503631591797
+        },
+        "26": {
+          "mean_entropy": 5.296114444732666,
+          "utilization_gini": 0.8079751133918762
+        },
+        "27": {
+          "mean_entropy": 5.379271984100342,
+          "utilization_gini": 0.824942409992218
+        },
+        "28": {
+          "mean_entropy": 5.345791816711426,
+          "utilization_gini": 0.8249930143356323
+        },
+        "29": {
+          "mean_entropy": 5.3217315673828125,
+          "utilization_gini": 0.8132898211479187
+        },
+        "30": {
+          "mean_entropy": 5.351718902587891,
+          "utilization_gini": 0.8036642670631409
+        },
+        "31": {
+          "mean_entropy": 5.372824192047119,
+          "utilization_gini": 0.8254637718200684
+        },
+        "32": {
+          "mean_entropy": 5.368995666503906,
+          "utilization_gini": 0.8207910656929016
+        },
+        "33": {
+          "mean_entropy": 5.3773512840271,
+          "utilization_gini": 0.8013609647750854
+        },
+        "34": {
+          "mean_entropy": 5.397806167602539,
+          "utilization_gini": 0.7704027891159058
+        },
+        "35": {
+          "mean_entropy": 5.352546215057373,
+          "utilization_gini": 0.7754295468330383
+        },
+        "36": {
+          "mean_entropy": 5.388347148895264,
+          "utilization_gini": 0.75706547498703
+        },
+        "37": {
+          "mean_entropy": 5.329128265380859,
+          "utilization_gini": 0.8336731195449829
+        },
+        "38": {
+          "mean_entropy": 5.275959491729736,
+          "utilization_gini": 0.8055940270423889
+        },
+        "39": {
+          "mean_entropy": 5.2420573234558105,
+          "utilization_gini": 0.7858877182006836
+        }
+      },
+      "l2": {
+        "0": {
+          "temporal_variance": 0.01911645382642746
+        },
+        "1": {
+          "temporal_variance": 0.012691184878349304
+        },
+        "2": {
+          "temporal_variance": 0.01002495363354683
+        },
+        "4": {
+          "temporal_variance": 0.017300911247730255
+        },
+        "5": {
+          "temporal_variance": 0.015834663063287735
+        },
+        "6": {
+          "temporal_variance": 0.0069084372371435165
+        },
+        "8": {
+          "temporal_variance": 0.011709599755704403
+        },
+        "9": {
+          "temporal_variance": 0.01848192885518074
+        },
+        "10": {
+          "temporal_variance": 0.004248110577464104
+        },
+        "12": {
+          "temporal_variance": 0.006224645767360926
+        },
+        "13": {
+          "temporal_variance": 0.009893065318465233
+        },
+        "14": {
+          "temporal_variance": 0.006490869447588921
+        },
+        "16": {
+          "temporal_variance": 0.0022618435323238373
+        },
+        "17": {
+          "temporal_variance": 0.007288334891200066
+        },
+        "18": {
+          "temporal_variance": 0.003788180649280548
+        },
+        "20": {
+          "temporal_variance": 0.0009545623324811459
+        },
+        "21": {
+          "temporal_variance": 0.005591582506895065
+        },
+        "22": {
+          "temporal_variance": 0.008888783864676952
+        },
+        "24": {
+          "temporal_variance": 0.002432628534734249
+        },
+        "25": {
+          "temporal_variance": 0.009569435380399227
+        },
+        "26": {
+          "temporal_variance": 0.016118371859192848
+        },
+        "28": {
+          "temporal_variance": 0.011889378540217876
+        },
+        "29": {
+          "temporal_variance": 0.01953199878334999
+        },
+        "30": {
+          "temporal_variance": 0.004537934437394142
+        },
+        "32": {
+          "temporal_variance": 0.015988443046808243
+        },
+        "33": {
+          "temporal_variance": 0.011771982535719872
+        },
+        "34": {
+          "temporal_variance": 0.008335456252098083
+        },
+        "36": {
+          "temporal_variance": 0.00015568196249660105
+        },
+        "37": {
+          "temporal_variance": 0.016599930822849274
+        },
+        "38": {
+          "temporal_variance": 0.014337465167045593
+        }
+      },
+      "l3": {
+        "3": {
+          "body_mass": 0.21724215149879456,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0238431915640831
+        },
+        "7": {
+          "body_mass": 0.21477365493774414,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01379118300974369
+        },
+        "11": {
+          "body_mass": 0.2919251322746277,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013945171609520912
+        },
+        "15": {
+          "body_mass": 0.3224709928035736,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.018486924469470978
+        },
+        "19": {
+          "body_mass": 0.39446955919265747,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.031499072909355164
+        },
+        "23": {
+          "body_mass": 0.2798457741737366,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013469668105244637
+        },
+        "27": {
+          "body_mass": 0.2203063815832138,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014378859661519527
+        },
+        "31": {
+          "body_mass": 0.2922232449054718,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.025230567902326584
+        },
+        "35": {
+          "body_mass": 0.2662600576877594,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03668416664004326
+        },
+        "39": {
+          "body_mass": 0.17394690215587616,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.021472681313753128
+        }
+      }
+    },
+    {
+      "condition": "lexical_ban",
+      "ending": "convergent",
+      "pair_id": "d8d79eb75f473c48990c8e2361d5c1fddf056124bc35fe54d9f830965d74e014",
+      "paper_id": "PMC6449298",
+      "source": "human",
+      "l1": {
+        "0": {
+          "mean_entropy": 5.375980377197266,
+          "utilization_gini": 0.6856713891029358
+        },
+        "1": {
+          "mean_entropy": 5.435441017150879,
+          "utilization_gini": 0.6942620277404785
+        },
+        "2": {
+          "mean_entropy": 5.437254428863525,
+          "utilization_gini": 0.7422769665718079
+        },
+        "3": {
+          "mean_entropy": 5.429264545440674,
+          "utilization_gini": 0.803469717502594
+        },
+        "4": {
+          "mean_entropy": 5.3906145095825195,
+          "utilization_gini": 0.7573456168174744
+        },
+        "5": {
+          "mean_entropy": 5.444138050079346,
+          "utilization_gini": 0.7471442222595215
+        },
+        "6": {
+          "mean_entropy": 5.41080904006958,
+          "utilization_gini": 0.8238568902015686
+        },
+        "7": {
+          "mean_entropy": 5.402857780456543,
+          "utilization_gini": 0.8598729968070984
+        },
+        "8": {
+          "mean_entropy": 5.438303470611572,
+          "utilization_gini": 0.8041155934333801
+        },
+        "9": {
+          "mean_entropy": 5.448033809661865,
+          "utilization_gini": 0.7888951897621155
+        },
+        "10": {
+          "mean_entropy": 5.4106764793396,
+          "utilization_gini": 0.8619312047958374
+        },
+        "11": {
+          "mean_entropy": 5.434894561767578,
+          "utilization_gini": 0.807216465473175
+        },
+        "12": {
+          "mean_entropy": 5.44028377532959,
+          "utilization_gini": 0.8136477470397949
+        },
+        "13": {
+          "mean_entropy": 5.415804862976074,
+          "utilization_gini": 0.8094691634178162
+        },
+        "14": {
+          "mean_entropy": 5.346594333648682,
+          "utilization_gini": 0.6412824988365173
+        },
+        "15": {
+          "mean_entropy": 5.377310752868652,
+          "utilization_gini": 0.8527491688728333
+        },
+        "16": {
+          "mean_entropy": 5.388462066650391,
+          "utilization_gini": 0.8560990691184998
+        },
+        "17": {
+          "mean_entropy": 5.408395767211914,
+          "utilization_gini": 0.7852768898010254
+        },
+        "18": {
+          "mean_entropy": 5.311774730682373,
+          "utilization_gini": 0.6821658611297607
+        },
+        "19": {
+          "mean_entropy": 5.341060638427734,
+          "utilization_gini": 0.8999237418174744
+        },
+        "20": {
+          "mean_entropy": 5.372076511383057,
+          "utilization_gini": 0.8847500681877136
+        },
+        "21": {
+          "mean_entropy": 5.3774027824401855,
+          "utilization_gini": 0.8017033338546753
+        },
+        "22": {
+          "mean_entropy": 5.365698337554932,
+          "utilization_gini": 0.8315021395683289
+        },
+        "23": {
+          "mean_entropy": 5.342606067657471,
+          "utilization_gini": 0.8517298102378845
+        },
+        "24": {
+          "mean_entropy": 5.373049259185791,
+          "utilization_gini": 0.8714594841003418
+        },
+        "25": {
+          "mean_entropy": 5.357433795928955,
+          "utilization_gini": 0.8274324536323547
+        },
+        "26": {
+          "mean_entropy": 5.301307678222656,
+          "utilization_gini": 0.794198215007782
+        },
+        "27": {
+          "mean_entropy": 5.37943696975708,
+          "utilization_gini": 0.8314982056617737
+        },
+        "28": {
+          "mean_entropy": 5.346756458282471,
+          "utilization_gini": 0.8305371999740601
+        },
+        "29": {
+          "mean_entropy": 5.326350212097168,
+          "utilization_gini": 0.8248801827430725
+        },
+        "30": {
+          "mean_entropy": 5.351739883422852,
+          "utilization_gini": 0.8102278113365173
+        },
+        "31": {
+          "mean_entropy": 5.375824928283691,
+          "utilization_gini": 0.8302337527275085
+        },
+        "32": {
+          "mean_entropy": 5.367565631866455,
+          "utilization_gini": 0.8374548554420471
+        },
+        "33": {
+          "mean_entropy": 5.370908260345459,
+          "utilization_gini": 0.8157681822776794
+        },
+        "34": {
+          "mean_entropy": 5.4004106521606445,
+          "utilization_gini": 0.7745891213417053
+        },
+        "35": {
+          "mean_entropy": 5.354101657867432,
+          "utilization_gini": 0.7812110781669617
+        },
+        "36": {
+          "mean_entropy": 5.391732215881348,
+          "utilization_gini": 0.7536494731903076
+        },
+        "37": {
+          "mean_entropy": 5.338962554931641,
+          "utilization_gini": 0.830653965473175
+        },
+        "38": {
+          "mean_entropy": 5.2905683517456055,
+          "utilization_gini": 0.7915058732032776
+        },
+        "39": {
+          "mean_entropy": 5.252048969268799,
+          "utilization_gini": 0.7791646122932434
+        }
+      },
+      "l2": {
+        "0": {
+          "temporal_variance": 0.01911645382642746
+        },
+        "1": {
+          "temporal_variance": 0.012723606079816818
+        },
+        "2": {
+          "temporal_variance": 0.010003848001360893
+        },
+        "4": {
+          "temporal_variance": 0.017217285931110382
+        },
+        "5": {
+          "temporal_variance": 0.016340507194399834
+        },
+        "6": {
+          "temporal_variance": 0.0071724820882081985
+        },
+        "8": {
+          "temporal_variance": 0.011915632523596287
+        },
+        "9": {
+          "temporal_variance": 0.018641917034983635
+        },
+        "10": {
+          "temporal_variance": 0.004157396033406258
+        },
+        "12": {
+          "temporal_variance": 0.0061173634603619576
+        },
+        "13": {
+          "temporal_variance": 0.009261921048164368
+        },
+        "14": {
+          "temporal_variance": 0.006353144999593496
+        },
+        "16": {
+          "temporal_variance": 0.002236722270026803
+        },
+        "17": {
+          "temporal_variance": 0.007294969633221626
+        },
+        "18": {
+          "temporal_variance": 0.0036721802316606045
+        },
+        "20": {
+          "temporal_variance": 0.0009310684399679303
+        },
+        "21": {
+          "temporal_variance": 0.005486887879669666
+        },
+        "22": {
+          "temporal_variance": 0.008829765021800995
+        },
+        "24": {
+          "temporal_variance": 0.00283620273694396
+        },
+        "25": {
+          "temporal_variance": 0.009769108146429062
+        },
+        "26": {
+          "temporal_variance": 0.016298990696668625
+        },
+        "28": {
+          "temporal_variance": 0.011943193152546883
+        },
+        "29": {
+          "temporal_variance": 0.019645940512418747
+        },
+        "30": {
+          "temporal_variance": 0.004414166323840618
+        },
+        "32": {
+          "temporal_variance": 0.015877364203333855
+        },
+        "33": {
+          "temporal_variance": 0.011904401704668999
+        },
+        "34": {
+          "temporal_variance": 0.008778510615229607
+        },
+        "36": {
+          "temporal_variance": 0.00018173980060964823
+        },
+        "37": {
+          "temporal_variance": 0.016086556017398834
+        },
+        "38": {
+          "temporal_variance": 0.014730354771018028
+        }
+      },
+      "l3": {
+        "3": {
+          "body_mass": 0.21784958243370056,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02417602576315403
+        },
+        "7": {
+          "body_mass": 0.21389248967170715,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013088984414935112
+        },
+        "11": {
+          "body_mass": 0.28557366132736206,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.013117702677845955
+        },
+        "15": {
+          "body_mass": 0.3146049976348877,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020100567489862442
+        },
+        "19": {
+          "body_mass": 0.36987683176994324,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02973049506545067
+        },
+        "23": {
+          "body_mass": 0.2806946039199829,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014037679880857468
+        },
+        "27": {
+          "body_mass": 0.23515547811985016,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.014373562298715115
+        },
+        "31": {
+          "body_mass": 0.30642756819725037,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02578442543745041
+        },
+        "35": {
+          "body_mass": 0.28256118297576904,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.041721343994140625
+        },
+        "39": {
+          "body_mass": 0.18804775178432465,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.023879308253526688
+        }
+      }
+    },
+    {
+      "condition": "structural",
+      "ending": "convergent",
+      "pair_id": "d8d79eb75f473c48990c8e2361d5c1fddf056124bc35fe54d9f830965d74e014",
+      "paper_id": "PMC6449298",
+      "source": "human",
+      "l1": {
+        "0": {
+          "mean_entropy": 5.375820159912109,
+          "utilization_gini": 0.682858407497406
+        },
+        "1": {
+          "mean_entropy": 5.43509578704834,
+          "utilization_gini": 0.6962929368019104
+        },
+        "2": {
+          "mean_entropy": 5.437984466552734,
+          "utilization_gini": 0.7649052143096924
+        },
+        "3": {
+          "mean_entropy": 5.430019378662109,
+          "utilization_gini": 0.804905354976654
+        },
+        "4": {
+          "mean_entropy": 5.391547679901123,
+          "utilization_gini": 0.7599095702171326
+        },
+        "5": {
+          "mean_entropy": 5.445286273956299,
+          "utilization_gini": 0.7405884265899658
+        },
+        "6": {
+          "mean_entropy": 5.411480903625488,
+          "utilization_gini": 0.8216120004653931
+        },
+        "7": {
+          "mean_entropy": 5.405060768127441,
+          "utilization_gini": 0.8526168465614319
+        },
+        "8": {
+          "mean_entropy": 5.4414801597595215,
+          "utilization_gini": 0.7975364327430725
+        },
+        "9": {
+          "mean_entropy": 5.4479475021362305,
+          "utilization_gini": 0.775297224521637
+        },
+        "10": {
+          "mean_entropy": 5.408692359924316,
+          "utilization_gini": 0.8500956892967224
+        },
+        "11": {
+          "mean_entropy": 5.43427038192749,
+          "utilization_gini": 0.8029911518096924
+        },
+        "12": {
+          "mean_entropy": 5.441818714141846,
+          "utilization_gini": 0.8079090118408203
+        },
+        "13": {
+          "mean_entropy": 5.416964530944824,
+          "utilization_gini": 0.7913268804550171
+        },
+        "14": {
+          "mean_entropy": 5.349257946014404,
+          "utilization_gini": 0.6450409293174744
+        },
+        "15": {
+          "mean_entropy": 5.372455596923828,
+          "utilization_gini": 0.8469792604446411
+        },
+        "16": {
+          "mean_entropy": 5.385097503662109,
+          "utilization_gini": 0.8551146984100342
+        },
+        "17": {
+          "mean_entropy": 5.40541934967041,
+          "utilization_gini": 0.7753361463546753
+        },
+        "18": {
+          "mean_entropy": 5.316282272338867,
+          "utilization_gini": 0.6838855743408203
+        },
+        "19": {
+          "mean_entropy": 5.339954853057861,
+          "utilization_gini": 0.8978461027145386
+        },
+        "20": {
+          "mean_entropy": 5.372768878936768,
+          "utilization_gini": 0.879906177520752
+        },
+        "21": {
+          "mean_entropy": 5.378225326538086,
+          "utilization_gini": 0.790280282497406
+        },
+        "22": {
+          "mean_entropy": 5.367576599121094,
+          "utilization_gini": 0.8057768940925598
+        },
+        "23": {
+          "mean_entropy": 5.347585678100586,
+          "utilization_gini": 0.8328055143356323
+        },
+        "24": {
+          "mean_entropy": 5.374450206756592,
+          "utilization_gini": 0.864234447479248
+        },
+        "25": {
+          "mean_entropy": 5.356139659881592,
+          "utilization_gini": 0.8177524209022522
+        },
+        "26": {
+          "mean_entropy": 5.302722930908203,
+          "utilization_gini": 0.7718073129653931
+        },
+        "27": {
+          "mean_entropy": 5.37370491027832,
+          "utilization_gini": 0.820164680480957
+        },
+        "28": {
+          "mean_entropy": 5.344109058380127,
+          "utilization_gini": 0.8104418516159058
+        },
+        "29": {
+          "mean_entropy": 5.323530673980713,
+          "utilization_gini": 0.8092279434204102
+        },
+        "30": {
+          "mean_entropy": 5.3544020652771,
+          "utilization_gini": 0.7969995141029358
+        },
+        "31": {
+          "mean_entropy": 5.37439489364624,
+          "utilization_gini": 0.8206120729446411
+        },
+        "32": {
+          "mean_entropy": 5.369873046875,
+          "utilization_gini": 0.8136283159255981
+        },
+        "33": {
+          "mean_entropy": 5.358823776245117,
+          "utilization_gini": 0.8007267713546753
+        },
+        "34": {
+          "mean_entropy": 5.3995537757873535,
+          "utilization_gini": 0.758524477481842
+        },
+        "35": {
+          "mean_entropy": 5.355193614959717,
+          "utilization_gini": 0.7681150436401367
+        },
+        "36": {
+          "mean_entropy": 5.392533779144287,
+          "utilization_gini": 0.7382773756980896
+        },
+        "37": {
+          "mean_entropy": 5.33750581741333,
+          "utilization_gini": 0.8353227972984314
+        },
+        "38": {
+          "mean_entropy": 5.290509223937988,
+          "utilization_gini": 0.7890780568122864
+        },
+        "39": {
+          "mean_entropy": 5.253844261169434,
+          "utilization_gini": 0.7762815952301025
+        }
+      },
+      "l2": {
+        "0": {
+          "temporal_variance": 0.01911645382642746
+        },
+        "1": {
+          "temporal_variance": 0.012743142433464527
+        },
+        "2": {
+          "temporal_variance": 0.00996321626007557
+        },
+        "4": {
+          "temporal_variance": 0.015908967703580856
+        },
+        "5": {
+          "temporal_variance": 0.015366693958640099
+        },
+        "6": {
+          "temporal_variance": 0.006805386394262314
+        },
+        "8": {
+          "temporal_variance": 0.011235489509999752
+        },
+        "9": {
+          "temporal_variance": 0.017152806743979454
+        },
+        "10": {
+          "temporal_variance": 0.0038297795690596104
+        },
+        "12": {
+          "temporal_variance": 0.005827534478157759
+        },
+        "13": {
+          "temporal_variance": 0.008779296651482582
+        },
+        "14": {
+          "temporal_variance": 0.00584406778216362
+        },
+        "16": {
+          "temporal_variance": 0.0019735898822546005
+        },
+        "17": {
+          "temporal_variance": 0.006753255147486925
+        },
+        "18": {
+          "temporal_variance": 0.003160464344546199
+        },
+        "20": {
+          "temporal_variance": 0.0007879155455157161
+        },
+        "21": {
+          "temporal_variance": 0.004652851261198521
+        },
+        "22": {
+          "temporal_variance": 0.007588238921016455
+        },
+        "24": {
+          "temporal_variance": 0.002324775792658329
+        },
+        "25": {
+          "temporal_variance": 0.009274001233279705
+        },
+        "26": {
+          "temporal_variance": 0.01578579843044281
+        },
+        "28": {
+          "temporal_variance": 0.011382155120372772
+        },
+        "29": {
+          "temporal_variance": 0.019435793161392212
+        },
+        "30": {
+          "temporal_variance": 0.004268275573849678
+        },
+        "32": {
+          "temporal_variance": 0.016315897926688194
+        },
+        "33": {
+          "temporal_variance": 0.01223798468708992
+        },
+        "34": {
+          "temporal_variance": 0.008682558313012123
+        },
+        "36": {
+          "temporal_variance": 0.0002685482322704047
+        },
+        "37": {
+          "temporal_variance": 0.016583357006311417
+        },
+        "38": {
+          "temporal_variance": 0.014271913096308708
+        }
+      },
+      "l3": {
+        "3": {
+          "body_mass": 0.21728071570396423,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.023163333535194397
+        },
+        "7": {
+          "body_mass": 0.21971465647220612,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0116041861474514
+        },
+        "11": {
+          "body_mass": 0.29721125960350037,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01896372064948082
+        },
+        "15": {
+          "body_mass": 0.325817346572876,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01948820985853672
+        },
+        "19": {
+          "body_mass": 0.3626188635826111,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03576052188873291
+        },
+        "23": {
+          "body_mass": 0.2755415439605713,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.019008561968803406
+        },
+        "27": {
+          "body_mass": 0.2446116954088211,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017628662288188934
+        },
+        "31": {
+          "body_mass": 0.3094800114631653,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.024071186780929565
+        },
+        "35": {
+          "body_mass": 0.2979379892349243,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.042931120842695236
+        },
+        "39": {
+          "body_mass": 0.19314993917942047,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.024274291470646858
+        }
+      }
+    },
+    {
+      "condition": "standard",
+      "ending": "convergent",
+      "pair_id": "d8d79eb75f473c48990c8e2361d5c1fddf056124bc35fe54d9f830965d74e014",
+      "paper_id": "PMC6449298",
+      "source": "llm",
+      "l1": {
+        "0": {
+          "mean_entropy": 5.382789134979248,
+          "utilization_gini": 0.668427586555481
+        },
+        "1": {
+          "mean_entropy": 5.4389495849609375,
+          "utilization_gini": 0.7052001953125
+        },
+        "2": {
+          "mean_entropy": 5.439076900482178,
+          "utilization_gini": 0.7446162700653076
+        },
+        "3": {
+          "mean_entropy": 5.427295684814453,
+          "utilization_gini": 0.7893908023834229
+        },
+        "4": {
+          "mean_entropy": 5.387299060821533,
+          "utilization_gini": 0.7578504085540771
+        },
+        "5": {
+          "mean_entropy": 5.448005199432373,
+          "utilization_gini": 0.7484972476959229
+        },
+        "6": {
+          "mean_entropy": 5.413926601409912,
+          "utilization_gini": 0.8270390033721924
+        },
+        "7": {
+          "mean_entropy": 5.398890972137451,
+          "utilization_gini": 0.8624941110610962
+        },
+        "8": {
+          "mean_entropy": 5.436789512634277,
+          "utilization_gini": 0.8106521368026733
+        },
+        "9": {
+          "mean_entropy": 5.449105739593506,
+          "utilization_gini": 0.7889236211776733
+        },
+        "10": {
+          "mean_entropy": 5.4099016189575195,
+          "utilization_gini": 0.8629276752471924
+        },
+        "11": {
+          "mean_entropy": 5.435689449310303,
+          "utilization_gini": 0.814091145992279
+        },
+        "12": {
+          "mean_entropy": 5.441151142120361,
+          "utilization_gini": 0.8153412938117981
+        },
+        "13": {
+          "mean_entropy": 5.419622898101807,
+          "utilization_gini": 0.8082612156867981
+        },
+        "14": {
+          "mean_entropy": 5.34950065612793,
+          "utilization_gini": 0.6352159976959229
+        },
+        "15": {
+          "mean_entropy": 5.384650707244873,
+          "utilization_gini": 0.8447139263153076
+        },
+        "16": {
+          "mean_entropy": 5.390382766723633,
+          "utilization_gini": 0.8544080257415771
+        },
+        "17": {
+          "mean_entropy": 5.408585071563721,
+          "utilization_gini": 0.7863138318061829
+        },
+        "18": {
+          "mean_entropy": 5.311025619506836,
+          "utilization_gini": 0.6903623342514038
+        },
+        "19": {
+          "mean_entropy": 5.336152076721191,
+          "utilization_gini": 0.9014050960540771
+        },
+        "20": {
+          "mean_entropy": 5.37152624130249,
+          "utilization_gini": 0.8845088481903076
+        },
+        "21": {
+          "mean_entropy": 5.37738037109375,
+          "utilization_gini": 0.8135565519332886
+        },
+        "22": {
+          "mean_entropy": 5.364682197570801,
+          "utilization_gini": 0.8371918797492981
+        },
+        "23": {
+          "mean_entropy": 5.338041305541992,
+          "utilization_gini": 0.860258936882019
+        },
+        "24": {
+          "mean_entropy": 5.372889995574951,
+          "utilization_gini": 0.8629529476165771
+        },
+        "25": {
+          "mean_entropy": 5.354207992553711,
+          "utilization_gini": 0.8345568180084229
+        },
+        "26": {
+          "mean_entropy": 5.2978105545043945,
+          "utilization_gini": 0.804935872554779
+        },
+        "27": {
+          "mean_entropy": 5.377371788024902,
+          "utilization_gini": 0.8232674598693848
+        },
+        "28": {
+          "mean_entropy": 5.346114635467529,
+          "utilization_gini": 0.8297539949417114
+        },
+        "29": {
+          "mean_entropy": 5.320316791534424,
+          "utilization_gini": 0.8172186613082886
+        },
+        "30": {
+          "mean_entropy": 5.350351333618164,
+          "utilization_gini": 0.802730143070221
+        },
+        "31": {
+          "mean_entropy": 5.371532440185547,
+          "utilization_gini": 0.824492335319519
+        },
+        "32": {
+          "mean_entropy": 5.367753982543945,
+          "utilization_gini": 0.8183972835540771
+        },
+        "33": {
+          "mean_entropy": 5.376575469970703,
+          "utilization_gini": 0.7910787463188171
+        },
+        "34": {
+          "mean_entropy": 5.398724555969238,
+          "utilization_gini": 0.7518142461776733
+        },
+        "35": {
+          "mean_entropy": 5.350492477416992,
+          "utilization_gini": 0.7621102333068848
+        },
+        "36": {
+          "mean_entropy": 5.387991428375244,
+          "utilization_gini": 0.7474912405014038
+        },
+        "37": {
+          "mean_entropy": 5.335593223571777,
+          "utilization_gini": 0.8300318121910095
+        },
+        "38": {
+          "mean_entropy": 5.2770185470581055,
+          "utilization_gini": 0.7987186908721924
+        },
+        "39": {
+          "mean_entropy": 5.246371746063232,
+          "utilization_gini": 0.7754327058792114
+        }
+      },
+      "l2": {
+        "0": {
+          "temporal_variance": 0.020607739686965942
+        },
+        "1": {
+          "temporal_variance": 0.01436474360525608
+        },
+        "2": {
+          "temporal_variance": 0.011120662093162537
+        },
+        "4": {
+          "temporal_variance": 0.020483672618865967
+        },
+        "5": {
+          "temporal_variance": 0.018584981560707092
+        },
+        "6": {
+          "temporal_variance": 0.00741735240444541
+        },
+        "8": {
+          "temporal_variance": 0.013183467090129852
+        },
+        "9": {
+          "temporal_variance": 0.02085721492767334
+        },
+        "10": {
+          "temporal_variance": 0.004477763548493385
+        },
+        "12": {
+          "temporal_variance": 0.006651428993791342
+        },
+        "13": {
+          "temporal_variance": 0.010313848033547401
+        },
+        "14": {
+          "temporal_variance": 0.006806048098951578
+        },
+        "16": {
+          "temporal_variance": 0.002335496246814728
+        },
+        "17": {
+          "temporal_variance": 0.007590768858790398
+        },
+        "18": {
+          "temporal_variance": 0.004186177626252174
+        },
+        "20": {
+          "temporal_variance": 0.001040192088112235
+        },
+        "21": {
+          "temporal_variance": 0.006113838870078325
+        },
+        "22": {
+          "temporal_variance": 0.009552272967994213
+        },
+        "24": {
+          "temporal_variance": 0.0025729285553097725
+        },
+        "25": {
+          "temporal_variance": 0.009757421910762787
+        },
+        "26": {
+          "temporal_variance": 0.017832711338996887
+        },
+        "28": {
+          "temporal_variance": 0.012161485850811005
+        },
+        "29": {
+          "temporal_variance": 0.0202128067612648
+        },
+        "30": {
+          "temporal_variance": 0.005086476914584637
+        },
+        "32": {
+          "temporal_variance": 0.017058640718460083
+        },
+        "33": {
+          "temporal_variance": 0.01216145046055317
+        },
+        "34": {
+          "temporal_variance": 0.008005084469914436
+        },
+        "36": {
+          "temporal_variance": 0.00014731643022969365
+        },
+        "37": {
+          "temporal_variance": 0.015709618106484413
+        },
+        "38": {
+          "temporal_variance": 0.013706058263778687
+        }
+      },
+      "l3": {
+        "3": {
+          "body_mass": 0.23377785086631775,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0306021086871624
+        },
+        "7": {
+          "body_mass": 0.22654607892036438,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.022006308659911156
+        },
+        "11": {
+          "body_mass": 0.3292141556739807,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01884172111749649
+        },
+        "15": {
+          "body_mass": 0.33294492959976196,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017754407599568367
+        },
+        "19": {
+          "body_mass": 0.4205869436264038,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0348709374666214
+        },
+        "23": {
+          "body_mass": 0.29533591866493225,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01795724779367447
+        },
+        "27": {
+          "body_mass": 0.20054486393928528,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.016082732006907463
+        },
+        "31": {
+          "body_mass": 0.2744601368904114,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02064177580177784
+        },
+        "35": {
+          "body_mass": 0.27224719524383545,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.03145952150225639
+        },
+        "39": {
+          "body_mass": 0.1908312737941742,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.025073274970054626
+        }
+      }
+    },
+    {
+      "condition": "lexical_ban",
+      "ending": "convergent",
+      "pair_id": "d8d79eb75f473c48990c8e2361d5c1fddf056124bc35fe54d9f830965d74e014",
+      "paper_id": "PMC6449298",
+      "source": "llm",
+      "l1": {
+        "0": {
+          "mean_entropy": 5.382744789123535,
+          "utilization_gini": 0.6699429154396057
+        },
+        "1": {
+          "mean_entropy": 5.439405918121338,
+          "utilization_gini": 0.7047792673110962
+        },
+        "2": {
+          "mean_entropy": 5.4391984939575195,
+          "utilization_gini": 0.7407857775688171
+        },
+        "3": {
+          "mean_entropy": 5.426795482635498,
+          "utilization_gini": 0.7915796637535095
+        },
+        "4": {
+          "mean_entropy": 5.387654781341553,
+          "utilization_gini": 0.7578629851341248
+        },
+        "5": {
+          "mean_entropy": 5.447213172912598,
+          "utilization_gini": 0.7489981651306152
+        },
+        "6": {
+          "mean_entropy": 5.413854122161865,
+          "utilization_gini": 0.8289205431938171
+        },
+        "7": {
+          "mean_entropy": 5.399930000305176,
+          "utilization_gini": 0.8637148141860962
+        },
+        "8": {
+          "mean_entropy": 5.4377641677856445,
+          "utilization_gini": 0.8100754022598267
+        },
+        "9": {
+          "mean_entropy": 5.4485650062561035,
+          "utilization_gini": 0.787016749382019
+        },
+        "10": {
+          "mean_entropy": 5.409626007080078,
+          "utilization_gini": 0.857207179069519
+        },
+        "11": {
+          "mean_entropy": 5.435701847076416,
+          "utilization_gini": 0.8115360736846924
+        },
+        "12": {
+          "mean_entropy": 5.441124439239502,
+          "utilization_gini": 0.815644383430481
+        },
+        "13": {
+          "mean_entropy": 5.420424938201904,
+          "utilization_gini": 0.8055293560028076
+        },
+        "14": {
+          "mean_entropy": 5.347635746002197,
+          "utilization_gini": 0.6422750353813171
+        },
+        "15": {
+          "mean_entropy": 5.381493091583252,
+          "utilization_gini": 0.8440909385681152
+        },
+        "16": {
+          "mean_entropy": 5.388396263122559,
+          "utilization_gini": 0.8496514558792114
+        },
+        "17": {
+          "mean_entropy": 5.408895015716553,
+          "utilization_gini": 0.7814520597457886
+        },
+        "18": {
+          "mean_entropy": 5.312585830688477,
+          "utilization_gini": 0.6835306286811829
+        },
+        "19": {
+          "mean_entropy": 5.3327317237854,
+          "utilization_gini": 0.898041844367981
+        },
+        "20": {
+          "mean_entropy": 5.369678497314453,
+          "utilization_gini": 0.883574366569519
+        },
+        "21": {
+          "mean_entropy": 5.377556800842285,
+          "utilization_gini": 0.8162505030632019
+        },
+        "22": {
+          "mean_entropy": 5.36676025390625,
+          "utilization_gini": 0.8259993195533752
+        },
+        "23": {
+          "mean_entropy": 5.341337203979492,
+          "utilization_gini": 0.8557507991790771
+        },
+        "24": {
+          "mean_entropy": 5.371927261352539,
+          "utilization_gini": 0.8705844283103943
+        },
+        "25": {
+          "mean_entropy": 5.354483604431152,
+          "utilization_gini": 0.836918294429779
+        },
+        "26": {
+          "mean_entropy": 5.303170204162598,
+          "utilization_gini": 0.792720377445221
+        },
+        "27": {
+          "mean_entropy": 5.377384662628174,
+          "utilization_gini": 0.8250606060028076
+        },
+        "28": {
+          "mean_entropy": 5.344860076904297,
+          "utilization_gini": 0.8318250179290771
+        },
+        "29": {
+          "mean_entropy": 5.325068950653076,
+          "utilization_gini": 0.8263065814971924
+        },
+        "30": {
+          "mean_entropy": 5.350982666015625,
+          "utilization_gini": 0.805937647819519
+        },
+        "31": {
+          "mean_entropy": 5.371510028839111,
+          "utilization_gini": 0.8310546875
+        },
+        "32": {
+          "mean_entropy": 5.365920543670654,
+          "utilization_gini": 0.8383157849311829
+        },
+        "33": {
+          "mean_entropy": 5.37528657913208,
+          "utilization_gini": 0.8092420101165771
+        },
+        "34": {
+          "mean_entropy": 5.399435997009277,
+          "utilization_gini": 0.7674013376235962
+        },
+        "35": {
+          "mean_entropy": 5.353802680969238,
+          "utilization_gini": 0.7701836824417114
+        },
+        "36": {
+          "mean_entropy": 5.39143705368042,
+          "utilization_gini": 0.7602328658103943
+        },
+        "37": {
+          "mean_entropy": 5.348678112030029,
+          "utilization_gini": 0.8160653114318848
+        },
+        "38": {
+          "mean_entropy": 5.29612398147583,
+          "utilization_gini": 0.7839692234992981
+        },
+        "39": {
+          "mean_entropy": 5.257859706878662,
+          "utilization_gini": 0.7726377248764038
+        }
+      },
+      "l2": {
+        "0": {
+          "temporal_variance": 0.020607739686965942
+        },
+        "1": {
+          "temporal_variance": 0.014438302256166935
+        },
+        "2": {
+          "temporal_variance": 0.011025898158550262
+        },
+        "4": {
+          "temporal_variance": 0.020363599061965942
+        },
+        "5": {
+          "temporal_variance": 0.01917199417948723
+        },
+        "6": {
+          "temporal_variance": 0.007648824714124203
+        },
+        "8": {
+          "temporal_variance": 0.013433216139674187
+        },
+        "9": {
+          "temporal_variance": 0.020932555198669434
+        },
+        "10": {
+          "temporal_variance": 0.004275493323802948
+        },
+        "12": {
+          "temporal_variance": 0.006498883478343487
+        },
+        "13": {
+          "temporal_variance": 0.009812843054533005
+        },
+        "14": {
+          "temporal_variance": 0.006771676242351532
+        },
+        "16": {
+          "temporal_variance": 0.0022979029454290867
+        },
+        "17": {
+          "temporal_variance": 0.007694887928664684
+        },
+        "18": {
+          "temporal_variance": 0.004114566836506128
+        },
+        "20": {
+          "temporal_variance": 0.0010326544288545847
+        },
+        "21": {
+          "temporal_variance": 0.005984646733850241
+        },
+        "22": {
+          "temporal_variance": 0.009596560150384903
+        },
+        "24": {
+          "temporal_variance": 0.0029400759376585484
+        },
+        "25": {
+          "temporal_variance": 0.009862951934337616
+        },
+        "26": {
+          "temporal_variance": 0.01810692995786667
+        },
+        "28": {
+          "temporal_variance": 0.012214850634336472
+        },
+        "29": {
+          "temporal_variance": 0.01975175365805626
+        },
+        "30": {
+          "temporal_variance": 0.004734729882329702
+        },
+        "32": {
+          "temporal_variance": 0.016297506168484688
+        },
+        "33": {
+          "temporal_variance": 0.012092886492609978
+        },
+        "34": {
+          "temporal_variance": 0.008219078183174133
+        },
+        "36": {
+          "temporal_variance": 0.00013935810420662165
+        },
+        "37": {
+          "temporal_variance": 0.016085660085082054
+        },
+        "38": {
+          "temporal_variance": 0.013954554684460163
+        }
+      },
+      "l3": {
+        "3": {
+          "body_mass": 0.23424232006072998,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.031162209808826447
+        },
+        "7": {
+          "body_mass": 0.22491702437400818,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020768847316503525
+        },
+        "11": {
+          "body_mass": 0.32204464077949524,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.018239298835396767
+        },
+        "15": {
+          "body_mass": 0.33133718371391296,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020566031336784363
+        },
+        "19": {
+          "body_mass": 0.4125188887119293,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.033422477543354034
+        },
+        "23": {
+          "body_mass": 0.3094637393951416,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.015789316967129707
+        },
+        "27": {
+          "body_mass": 0.2160525918006897,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01658150926232338
+        },
+        "31": {
+          "body_mass": 0.28687846660614014,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01897241175174713
+        },
+        "35": {
+          "body_mass": 0.27988946437835693,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.0350937657058239
+        },
+        "39": {
+          "body_mass": 0.19548024237155914,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02618129923939705
+        }
+      }
+    },
+    {
+      "condition": "structural",
+      "ending": "convergent",
+      "pair_id": "d8d79eb75f473c48990c8e2361d5c1fddf056124bc35fe54d9f830965d74e014",
+      "paper_id": "PMC6449298",
+      "source": "llm",
+      "l1": {
+        "0": {
+          "mean_entropy": 5.3825860023498535,
+          "utilization_gini": 0.6706079840660095
+        },
+        "1": {
+          "mean_entropy": 5.439304828643799,
+          "utilization_gini": 0.7095863223075867
+        },
+        "2": {
+          "mean_entropy": 5.439858436584473,
+          "utilization_gini": 0.7590542435646057
+        },
+        "3": {
+          "mean_entropy": 5.427439212799072,
+          "utilization_gini": 0.7909945845603943
+        },
+        "4": {
+          "mean_entropy": 5.389870643615723,
+          "utilization_gini": 0.7612178325653076
+        },
+        "5": {
+          "mean_entropy": 5.448819160461426,
+          "utilization_gini": 0.7498358488082886
+        },
+        "6": {
+          "mean_entropy": 5.41383695602417,
+          "utilization_gini": 0.8274599313735962
+        },
+        "7": {
+          "mean_entropy": 5.401018142700195,
+          "utilization_gini": 0.8626877069473267
+        },
+        "8": {
+          "mean_entropy": 5.440433979034424,
+          "utilization_gini": 0.8042876124382019
+        },
+        "9": {
+          "mean_entropy": 5.448927879333496,
+          "utilization_gini": 0.7809890508651733
+        },
+        "10": {
+          "mean_entropy": 5.407553672790527,
+          "utilization_gini": 0.851836085319519
+        },
+        "11": {
+          "mean_entropy": 5.435355186462402,
+          "utilization_gini": 0.807221531867981
+        },
+        "12": {
+          "mean_entropy": 5.444006443023682,
+          "utilization_gini": 0.8107110261917114
+        },
+        "13": {
+          "mean_entropy": 5.421942234039307,
+          "utilization_gini": 0.7862169742584229
+        },
+        "14": {
+          "mean_entropy": 5.350677490234375,
+          "utilization_gini": 0.6414331793785095
+        },
+        "15": {
+          "mean_entropy": 5.377185344696045,
+          "utilization_gini": 0.8428534269332886
+        },
+        "16": {
+          "mean_entropy": 5.385361671447754,
+          "utilization_gini": 0.852168619632721
+        },
+        "17": {
+          "mean_entropy": 5.406062602996826,
+          "utilization_gini": 0.779536783695221
+        },
+        "18": {
+          "mean_entropy": 5.31666898727417,
+          "utilization_gini": 0.6803568005561829
+        },
+        "19": {
+          "mean_entropy": 5.330113887786865,
+          "utilization_gini": 0.8965685367584229
+        },
+        "20": {
+          "mean_entropy": 5.366436958312988,
+          "utilization_gini": 0.8809309601783752
+        },
+        "21": {
+          "mean_entropy": 5.379006385803223,
+          "utilization_gini": 0.8067879676818848
+        },
+        "22": {
+          "mean_entropy": 5.368335723876953,
+          "utilization_gini": 0.8104248046875
+        },
+        "23": {
+          "mean_entropy": 5.350022792816162,
+          "utilization_gini": 0.835478663444519
+        },
+        "24": {
+          "mean_entropy": 5.375149250030518,
+          "utilization_gini": 0.8607640862464905
+        },
+        "25": {
+          "mean_entropy": 5.356138229370117,
+          "utilization_gini": 0.826752781867981
+        },
+        "26": {
+          "mean_entropy": 5.307901382446289,
+          "utilization_gini": 0.7813131213188171
+        },
+        "27": {
+          "mean_entropy": 5.378066539764404,
+          "utilization_gini": 0.8163725733757019
+        },
+        "28": {
+          "mean_entropy": 5.350143909454346,
+          "utilization_gini": 0.8147140741348267
+        },
+        "29": {
+          "mean_entropy": 5.326440811157227,
+          "utilization_gini": 0.8099870085716248
+        },
+        "30": {
+          "mean_entropy": 5.3568291664123535,
+          "utilization_gini": 0.7925899028778076
+        },
+        "31": {
+          "mean_entropy": 5.374418258666992,
+          "utilization_gini": 0.8267275094985962
+        },
+        "32": {
+          "mean_entropy": 5.370866298675537,
+          "utilization_gini": 0.8216720819473267
+        },
+        "33": {
+          "mean_entropy": 5.376935958862305,
+          "utilization_gini": 0.7978726029396057
+        },
+        "34": {
+          "mean_entropy": 5.399796009063721,
+          "utilization_gini": 0.7559982538223267
+        },
+        "35": {
+          "mean_entropy": 5.355625152587891,
+          "utilization_gini": 0.7606664299964905
+        },
+        "36": {
+          "mean_entropy": 5.392121315002441,
+          "utilization_gini": 0.7386011481285095
+        },
+        "37": {
+          "mean_entropy": 5.345598220825195,
+          "utilization_gini": 0.8255068063735962
+        },
+        "38": {
+          "mean_entropy": 5.296327590942383,
+          "utilization_gini": 0.7792168855667114
+        },
+        "39": {
+          "mean_entropy": 5.258915424346924,
+          "utilization_gini": 0.764555811882019
+        }
+      },
+      "l2": {
+        "0": {
+          "temporal_variance": 0.020607739686965942
+        },
+        "1": {
+          "temporal_variance": 0.014437869191169739
+        },
+        "2": {
+          "temporal_variance": 0.011019612662494183
+        },
+        "4": {
+          "temporal_variance": 0.019148262217640877
+        },
+        "5": {
+          "temporal_variance": 0.017916986718773842
+        },
+        "6": {
+          "temporal_variance": 0.007262870203703642
+        },
+        "8": {
+          "temporal_variance": 0.01254274696111679
+        },
+        "9": {
+          "temporal_variance": 0.019211269915103912
+        },
+        "10": {
+          "temporal_variance": 0.00395856611430645
+        },
+        "12": {
+          "temporal_variance": 0.0061512291431427
+        },
+        "13": {
+          "temporal_variance": 0.0093678068369627
+        },
+        "14": {
+          "temporal_variance": 0.006236692890524864
+        },
+        "16": {
+          "temporal_variance": 0.0020111503545194864
+        },
+        "17": {
+          "temporal_variance": 0.006909287068992853
+        },
+        "18": {
+          "temporal_variance": 0.0035672951489686966
+        },
+        "20": {
+          "temporal_variance": 0.0007600433891639113
+        },
+        "21": {
+          "temporal_variance": 0.005147733725607395
+        },
+        "22": {
+          "temporal_variance": 0.008765860460698605
+        },
+        "24": {
+          "temporal_variance": 0.0026726010255515575
+        },
+        "25": {
+          "temporal_variance": 0.009797748178243637
+        },
+        "26": {
+          "temporal_variance": 0.018021581694483757
+        },
+        "28": {
+          "temporal_variance": 0.011975480243563652
+        },
+        "29": {
+          "temporal_variance": 0.020044153556227684
+        },
+        "30": {
+          "temporal_variance": 0.004791442304849625
+        },
+        "32": {
+          "temporal_variance": 0.01685599610209465
+        },
+        "33": {
+          "temporal_variance": 0.012097186408936977
+        },
+        "34": {
+          "temporal_variance": 0.008629969321191311
+        },
+        "36": {
+          "temporal_variance": 0.00016315479297190905
+        },
+        "37": {
+          "temporal_variance": 0.016090065240859985
+        },
+        "38": {
+          "temporal_variance": 0.013569656759500504
+        }
+      },
+      "l3": {
+        "3": {
+          "body_mass": 0.23157568275928497,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.02913585864007473
+        },
+        "7": {
+          "body_mass": 0.2286437451839447,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.017766837030649185
+        },
+        "11": {
+          "body_mass": 0.3299410045146942,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.024063507094979286
+        },
+        "15": {
+          "body_mass": 0.35332056879997253,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.021853512153029442
+        },
+        "19": {
+          "body_mass": 0.4345797300338745,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.037646882236003876
+        },
+        "23": {
+          "body_mass": 0.31359636783599854,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01567710191011429
+        },
+        "27": {
+          "body_mass": 0.24270814657211304,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01357734203338623
+        },
+        "31": {
+          "body_mass": 0.3132997155189514,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.01548329833894968
+        },
+        "35": {
+          "body_mass": 0.3057311773300171,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.029863178730010986
+        },
+        "39": {
+          "body_mass": 0.1969645470380783,
+          "entity_lookback_ratio": 1.0,
+          "generic_mass": 0.0,
+          "roots_mass": 0.020946361124515533
+        }
+      }
+    }
+  ],
+  "interventions": [
+    {
+      "paper_id": "PMC6392630",
+      "pair_id": "572099665997003a46b5229c56ab4aa9f5ad2c1713205895f1c3f37aec9ed9f9",
+      "sweep": [
+        {
+          "alpha": -1.0,
+          "dag_sink_in": 0.10365749803123693,
+          "gate0_pass": false,
+          "hollow_tail": false,
+          "empty_completion": false
+        },
+        {
+          "alpha": 0.0,
+          "dag_sink_in": 0.10703531053039159,
+          "gate0_pass": false,
+          "hollow_tail": false,
+          "empty_completion": false
+        },
+        {
+          "alpha": 1.0,
+          "dag_sink_in": 0.10703531053039159,
+          "gate0_pass": false,
+          "hollow_tail": false,
+          "empty_completion": false
+        },
+        {
+          "alpha": 2.0,
+          "dag_sink_in": 0.10703531053039159,
+          "gate0_pass": false,
+          "hollow_tail": false,
+          "empty_completion": false
+        }
+      ]
+    },
+    {
+      "paper_id": "PMC6449298",
+      "pair_id": "d8d79eb75f473c48990c8e2361d5c1fddf056124bc35fe54d9f830965d74e014",
+      "sweep": [
+        {
+          "alpha": -1.0,
+          "dag_sink_in": 0.0797519279273763,
+          "gate0_pass": true,
+          "hollow_tail": false,
+          "empty_completion": false
+        },
+        {
+          "alpha": 0.0,
+          "dag_sink_in": 0.10620448189736893,
+          "gate0_pass": true,
+          "hollow_tail": false,
+          "empty_completion": false
+        },
+        {
+          "alpha": 1.0,
+          "dag_sink_in": 0.07720590580261652,
+          "gate0_pass": true,
+          "hollow_tail": false,
+          "empty_completion": false
+        },
+        {
+          "alpha": 2.0,
+          "dag_sink_in": 0.1052969651303461,
+          "gate0_pass": true,
+          "hollow_tail": false,
+          "empty_completion": false
+        }
+      ]
+    }
+  ]
+}
