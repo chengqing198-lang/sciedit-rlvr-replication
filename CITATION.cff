@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the software and the accompanying study when using the replication materials."
+title: "SciEdit-RLVR replication software"
+type: software
+abstract: >-
+  Chenchen Wang (wangchengzhi22@mails.ucas.ac.cn). Funding: This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors. AI declaration: During the preparation of this work, the author used generative AI and AI-assisted tools solely to assist with software coding and to improve manuscript readability and language clarity. After using these tools, the author reviewed, verified, and edited all code and text as needed and takes full responsibility for the content of the publication.
+version: "1.0"
+license: MIT
+authors:
+  - family-names: Wang
+    given-names: Chenchen
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+    email: "wangchengzhi22@mails.ucas.ac.cn"
+preferred-citation:
+  type: unpublished
+  title: "Beyond Lexical Debiasing: Restoring Discourse Connectivity and Discipline-Native Rhythm in Scientific Editing via Verifiable Structural Reinforcement Learning"
+  year: 2026
+  doi: "10.5281/zenodo.24884128"
+  authors:
+    - family-names: Wang
+      given-names: Chenchen
+      orcid: "https://orcid.org/0009-0005-4884-3861"

@@ -1,0 +1,25 @@
+{
+  "notes": "Chenchen Wang (wangchengzhi22@mails.ucas.ac.cn). Funding: This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors. AI declaration: During the preparation of this work, the author used generative AI and AI-assisted tools solely to assist with software coding and to improve manuscript readability and language clarity. After using these tools, the author reviewed, verified, and edited all code and text as needed and takes full responsibility for the content of the publication.",
+  "upload_type": "software",
+  "title": "SciEdit-RLVR replication software",
+  "creators": [
+    {
+      "name": "Wang, Chenchen",
+      "email": "wangchengzhi22@mails.ucas.ac.cn",
+      "orcid": "0009-0005-4884-3861",
+      "affiliation": "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China"
+    }
+  ],
+  "description": "Deterministic scientific editing verifier, public measurements, table and figure reproduction, and research software.",
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0",
+  "language": "eng",
+  "keywords": [
+    "scientific editing",
+    "working memory",
+    "discourse coherence",
+    "reinforcement learning",
+    "entity continuity"
+  ]
+}
