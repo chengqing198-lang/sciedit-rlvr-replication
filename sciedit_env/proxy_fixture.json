@@ -1,0 +1,28 @@
+{
+  "weights": [
+    -0.2125373368983671,
+    0.012224336882283261,
+    -0.11635710103793413,
+    -0.43762679443155456,
+    0.03986961378905946,
+    -0.003581357226339363,
+    -0.044236864927221065
+  ],
+  "bias": -0.5033333091526938,
+  "train_journals": [
+    "CompAI_Top_GenomeBiol",
+    "CompAI_Top_NatMethMI",
+    "CompAI_Top_PLoSComputBiol",
+    "EarthHydro_Top_ACP",
+    "EarthHydro_Top_EHP_CEE",
+    "EarthHydro_Top_HESS",
+    "EcoEnv_Top_GlobChangBiol",
+    "EcoEnv_Top_ISME_ProcB",
+    "EcoEnv_Top_NatEcolEvol",
+    "EconSoc_Top_HealthEconPsych",
+    "EconSoc_Top_NatHumBehav",
+    "EconSoc_Top_SocSciMed"
+  ],
+  "pairs": 360,
+  "source": "pilot_structured_corpus.jsonl.gz"
+}
