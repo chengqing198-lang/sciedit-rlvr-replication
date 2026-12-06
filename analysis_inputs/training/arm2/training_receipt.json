@@ -1,0 +1,14 @@
+{
+  "steps": 100,
+  "status": "complete",
+  "device": "NVIDIA GB10",
+  "identity": {
+    "stage": "grpo",
+    "large_memory_worker": true,
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "generations": 8,
+    "seed": 8,
+    "arm": "arm2",
+    "nli": false
+  }
+}
