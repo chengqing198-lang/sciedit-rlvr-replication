@@ -1,0 +1,345 @@
+{
+  "source_tokens": 12673,
+  "status": "complete",
+  "peak_cuda_bytes": 79126665728,
+  "identity": {
+    "mode": "isolated_paragraph",
+    "paper_id": "PMC8248648",
+    "manuscript_sha256": "9e14d22dd751e7aea7a8b5c26a1229d6e1a850ea01ce0a8a8bbef7e6f5b83046"
+  },
+  "trace": [
+    {
+      "paragraph": 1,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 2,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 3,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 4,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 5,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 6,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 7,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 8,
+      "attempts": 3,
+      "fallback": false
+    },
+    {
+      "paragraph": 9,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 10,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 11,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 12,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 13,
+      "attempts": 3,
+      "fallback": false
+    },
+    {
+      "paragraph": 14,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 15,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 16,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 17,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 18,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 19,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 20,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 21,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 22,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 23,
+      "attempts": 3,
+      "fallback": false
+    },
+    {
+      "paragraph": 24,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 25,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 26,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 27,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 28,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 29,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 30,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 31,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 32,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 33,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 34,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 35,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 36,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 37,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 38,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 39,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 40,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 41,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 42,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 43,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 44,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 45,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 46,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 47,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 48,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 49,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 50,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 51,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 52,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 53,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 54,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 55,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 56,
+      "attempts": 3,
+      "fallback": false
+    },
+    {
+      "paragraph": 57,
+      "attempts": 3,
+      "fallback": false
+    },
+    {
+      "paragraph": 58,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 59,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 60,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 61,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 62,
+      "attempts": 1,
+      "fallback": false
+    }
+  ],
+  "metrics": {
+    "source": {
+      "macro": {
+        "full_order_inter_block_continuity": {
+          "mean_cosine_adj_15": 0.9477719346682231
+        }
+      }
+    },
+    "rewritten": {
+      "macro": {
+        "full_order_inter_block_continuity": {
+          "mean_cosine_adj_15": 0.9386121511459351
+        },
+        "v22_probability": 0.14620753441602727
+      },
+      "paper_mean": {
+        "anchor_conservation_rate": 1.0,
+        "dag_sink_in": 0.08555239661914012,
+        "hollow_tail_rate": 0.0,
+        "mahalanobis_distance": 5.1422348680275
+      }
+    }
+  }
+}

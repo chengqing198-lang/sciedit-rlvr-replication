@@ -1,0 +1,240 @@
+{
+  "source_tokens": 10691,
+  "status": "complete",
+  "peak_cuda_bytes": 79126665728,
+  "identity": {
+    "mode": "isolated_paragraph",
+    "paper_id": "PMC7141688",
+    "manuscript_sha256": "23f5de6e69933f367639ea4b2f4977fdd35bfdf843df9b13fb00f940aab2b7f3"
+  },
+  "trace": [
+    {
+      "paragraph": 1,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 2,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 3,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 4,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 5,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 6,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 7,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 8,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 9,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 10,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 11,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 12,
+      "attempts": 3,
+      "fallback": false
+    },
+    {
+      "paragraph": 13,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 14,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 15,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 16,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 17,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 18,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 19,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 20,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 21,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 22,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 23,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 24,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 25,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 26,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 27,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 28,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 29,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 30,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 31,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 32,
+      "attempts": 3,
+      "fallback": false
+    },
+    {
+      "paragraph": 33,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 34,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 35,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 36,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 37,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 38,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 39,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 40,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 41,
+      "attempts": 1,
+      "fallback": false
+    }
+  ],
+  "metrics": {
+    "source": {
+      "macro": {
+        "full_order_inter_block_continuity": {
+          "mean_cosine_adj_15": 0.9437642415364583
+        }
+      }
+    },
+    "rewritten": {
+      "macro": {
+        "full_order_inter_block_continuity": {
+          "mean_cosine_adj_15": 0.9428045948346456
+        },
+        "v22_probability": 0.07293585870296104
+      },
+      "paper_mean": {
+        "anchor_conservation_rate": 1.0,
+        "dag_sink_in": 0.08493381503492237,
+        "hollow_tail_rate": 0.0,
+        "mahalanobis_distance": 4.88269832064883
+      }
+    }
+  }
+}
