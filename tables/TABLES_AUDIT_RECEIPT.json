@@ -1,0 +1,120 @@
+{
+  "author": "Chenchen Wang",
+  "orcid": "0009-0005-4884-3861",
+  "email": "wangchengzhi22@mails.ucas.ac.cn",
+  "seed": 20261206,
+  "resamples": 2000,
+  "confidence": 0.95,
+  "verified_run_hashes": 37,
+  "tables": {
+    "table1_blind_1800_ablation.csv": {
+      "rows": 144,
+      "columns": 19,
+      "sha256": "4ac2ea546e1a443833d51dfb1c0a426e187f66daf93f7057a24280789345dfc4"
+    },
+    "table2_cross_scale_synthesis.csv": {
+      "rows": 177,
+      "columns": 9,
+      "sha256": "253785ed6bbdf8f495da97310d2f17c75f9506e8e1d01ba41a6a4b18de970fbf"
+    },
+    "tableS1_discipline_calibration_profiles.csv": {
+      "rows": 114,
+      "columns": 6,
+      "sha256": "d3b4f04f2c6b6f04ede3b02b5c8659b92b6e321b6ffa4aa29e3407416ab530f1"
+    },
+    "tableS2_hardware_and_training_telemetry.csv": {
+      "rows": 8586,
+      "columns": 8,
+      "sha256": "fb3956dfcb22bf3ab124523831157bf8cbb3c85c46ec288d98d6b7026ef2642d"
+    },
+    "tableS3_blind_1800_by_discipline_and_section.csv": {
+      "rows": 2304,
+      "columns": 10,
+      "sha256": "aad57d81abbcad427c7bbee9eaf6f174ac993444d5851abaf96e16a4a20b9bc2"
+    },
+    "tableS4_external_4cohorts_full_matrix.csv": {
+      "rows": 486,
+      "columns": 13,
+      "sha256": "28357654b5ffdb2c5a5a572307993ce62716036891dbc409b8a97dc5ed7608bb"
+    },
+    "tableS5_hybrid_cusum_splice_ablation.csv": {
+      "rows": 44,
+      "columns": 13,
+      "sha256": "f972dfeedda8a13c185e93772f76d99d9f5c907269c9da4b6333419698e08f65"
+    },
+    "tableS6_track2_8papers_paired_comparison.csv": {
+      "rows": 117,
+      "columns": 14,
+      "sha256": "aa22459cc3c05b0a4c61212f42796ee5d0f8ca9bb19f0f4a7d15b9e12b5d880a"
+    },
+    "tableS7_mechanistic_3layer_probing.csv": {
+      "rows": 102,
+      "columns": 12,
+      "sha256": "46e41da967f65e5e3f0b0a3a534cafee05b07eeac437bf3ed2c7e3c4f231f96e"
+    },
+    "tableS8_layerwise_drift_and_steering.csv": {
+      "rows": 88,
+      "columns": 14,
+      "sha256": "ad8d7909d6377e38c23dffe9ce97a9654b79b5e70d68f2469080f09534dab0bb"
+    }
+  },
+  "inputs": {
+    "results_dgx_spark/full_overnight_verified/DGX_SPARK_COMPLETE_RECEIPT.json": "ce558138b36c1b08bd3ef5385a5b16ea965fd9d5efd6056aa32c26e7707a6905",
+    "data/eval_unseen_journal_hard_2000.jsonl.gz": "67191535cda54e71ca2202085a83bbc010fdc219c7c6504fd85a69eeb17ad4ed",
+    "data/real_counterfactual_eval_pairs.jsonl.gz": "e2d6afc264283639709f8bb04d7b0450214fd3c83c3461364b89fa69c72e2e17",
+    "results_dgx_spark/full_overnight_verified/unseen_arm1.jsonl": "9e4f7ebc7e442358d22af8ffc4e6219a79fc3963fb1a131b481f6b87a8538d36",
+    "results_dgx_spark/full_overnight_verified/unseen_arm1_scores.jsonl": "87546b1171354fa1d0eb5f477b278dc3ff73928a306b5e52055fe64d05b61c1b",
+    "results_dgx_spark/full_overnight_verified/unseen_arm2.jsonl": "7f418f2fdfaa37eccd97d9061c84d7a390685b53588c87f773984bcb179dc366",
+    "results_dgx_spark/full_overnight_verified/unseen_arm2_scores.jsonl": "a4cd0884f5bdbe539fcdb5a8d847182497b6312166b8daf2c5b52f4ce51fe4df",
+    "results_dgx_spark/full_overnight_verified/unseen_arm3.jsonl": "2ec1d9bfe34625c4365fc6d52ebe5b6c3b35582efd477ba4d2edf9369df83987",
+    "results_dgx_spark/full_overnight_verified/unseen_arm3_scores.jsonl": "95a94d00ec9dac8de92dab3ff57c0519ea6dfc1ba9a1f18ebfc93ea31bf895ee",
+    "results_dgx_spark/full_overnight_verified/EMPIRICAL_SUMMARY_METRICS.json": "b25e4f6db5b849f142ba18b459e6cd08f614a5db28ced31f8f2369c6710a26b0",
+    "results_dgx_spark/full_overnight_verified/external_scores.jsonl": "463e66b0edb8ef882b3b681a82b47be7e84e5bd3f511735133ad2fcca550b174",
+    "results_dgx_spark/full_overnight_verified/hybrid_scores.jsonl": "27c860bf3ef85be647a7a1afd395e2ff6153cac61deece1884150e3b186d780a",
+    "results_dgx_spark/full_overnight_verified/track2/global/manifest.json": "a802a3adaa81d200b862053b21d4003344652ebc0049cc6821ed708d037caa00",
+    "results_dgx_spark/full_overnight_verified/track2/global/e4506277fed1f8f3ac3a0e3cd34b8ae2a97be1d10759e4f89528fdf6d1f2111b.jsonl": "7d6da8929fd66da625bc6c587855aec635dbabc6fe1f4ba2d91aae10dda0d468",
+    "results_dgx_spark/full_overnight_verified/track2/global/7603d9e61515e1c18043d58d9b0d7a085b4f82dc9d7a30b94197f95fce1a5a0b.jsonl": "0db45c7d43f486eda52941c0639af74c37338e48ba55ec2ed97035b1e13d4be6",
+    "results_dgx_spark/full_overnight_verified/track2/global/b8fe0c30d5e9ebc7623b8f8e3e480bccc3a647247b15ccb8f843f7259d81c49f.jsonl": "1886d977dc26fe93fc0dd39c7a2681f5c7411ca23ce9658222acf7d8261dc086",
+    "results_dgx_spark/full_overnight_verified/track2/global/d5c835a69f80e50f29baa43102983144c926845ea3a4516a6f681ea10ed6830d.jsonl": "b8eca5af37ae37346f1b6c6e75d4346daebd029fe78fa2b56bb9680d1206711c",
+    "results_dgx_spark/full_overnight_verified/track2/global/77cd79e0fa2262770ffeeefde4c453f197e056730dc0f6d72c7e856147e92e66.jsonl": "781be2d804bbc9e4769b19aec38d8e3dc3122839df4cac27f5d627201a3837f9",
+    "results_dgx_spark/full_overnight_verified/track2/global/6092535a44fb1052f8a8a27b35366cc05b9ee14fcc6a686630046c2a5f0ed6d7.jsonl": "74c20500e0f1742f12d23b4923b32a8a8ce967cdf01381b16ea02f4d579936dd",
+    "results_dgx_spark/full_overnight_verified/track2/global/e9225f784e838f6dee2888e194ba0093ee836f578ee6d79d2227f340c2f04f3c.jsonl": "1f5c7c7bb9d96a7d9bf6e4a999e5e7a5433cb82fdf05f405bb973436fd589dfa",
+    "results_dgx_spark/full_overnight_verified/track2/global/d3a0feb0e4bfde7c8722adb6bdda939751564324afe73b57662aa1900efe53b1.jsonl": "cd0a02e89401c9e343354543e3c13f8c5e707acbc4e8eb2625393a2603ac321a",
+    "results_dgx_spark/full_overnight_verified/track2/isolated_paragraph/manifest.json": "acf5c17d55f70e7ecc51294214429d8be7bcb25ea97391285bee593cf8876a86",
+    "results_dgx_spark/full_overnight_verified/track2/isolated_paragraph/5abb349a56243877aa994297030a5e73fe38479f69d1ec3f2570afff29a1efaa.jsonl": "0ea5f5e728f24cc82ca65a485605e4cb1722947e55e0d6e252f98007190478d8",
+    "results_dgx_spark/full_overnight_verified/track2/isolated_paragraph/6c5d523327aa77b7dda023826fe83393a2d823141c7ef3e4c22f1205f811e910.jsonl": "dc6ca3d158f8774a6e213b604ee47e107a290de142c05c995de37c787f96463b",
+    "results_dgx_spark/full_overnight_verified/track2/isolated_paragraph/ab27d0b712c3bc7771ab81860037d98b106294ef1a13922ed421a8f6f8d5aaa0.jsonl": "3705a81f54d1051afa34505eefd75e9ceb3c67f7e16b970afb450e3ed1ca004a",
+    "results_dgx_spark/full_overnight_verified/track2/isolated_paragraph/0da1cba90fa454834fa83ea87cb72b87c96598b6ce53f3b02205827e9384c3d6.jsonl": "d0cf6209d7388040827ac722a735a964ef86c53dc35a313dc670f7aaa1f3a2ea",
+    "results_dgx_spark/full_overnight_verified/track2/isolated_paragraph/d0095f9ebab5f1702ca1cbdfa7cc371faaed5656f78026b8b52894c1e6a96cfc.jsonl": "9ea2834cad554cae4b397de2e996f4dff445438d396dd2e76c0d103ebd50c51d",
+    "results_dgx_spark/full_overnight_verified/track2/isolated_paragraph/47846a1e0e23eb82e86eb479f3a36bf342efd5999c16fb87700ee8a81a71ce4e.jsonl": "8b26b2c984300ed0abaf3cd21fcffcee9667215c94366b0e18dca11f7b5b8f51",
+    "results_dgx_spark/full_overnight_verified/track2/isolated_paragraph/a8bd507465a106a6975283396560eb4e8ca909582a2775098cf69e062dac25de.jsonl": "910bd311c9e737d493e6807015d239ba78aafd3bb8d8e2c85e0dec78eddc003f",
+    "results_dgx_spark/full_overnight_verified/track2/isolated_paragraph/ae0df2faa87b26fb837c39db9c0030f7f08ec5080f60da9519894b7cf951b412.jsonl": "244b5723dc0f552624cea6c57948c202e6c4b6e410d63319cd12a037250dbfc9",
+    "results_dgx_spark/full_overnight_verified/track2/probing/both_manifest.json": "67900c70df5362adeaa664731c41dd2c26b78e14ce24eb3aa5c60e5412f6f29f",
+    "results_dgx_spark/full_overnight_verified/track2/probing/769724f0f4b63ac340ed8b8fda857d6b866f7e2adc326a13e4610e60382f2628.json": "0e3751ef79db7acac3af0f70331f2448185f010bc938014586fcc9b71a265a19",
+    "results_dgx_spark/full_overnight_verified/track2/probing/4c82c1e28b9f63e6aaa0720629a427342a3c989bc0c3e2c1dd93ac07c5afb258.json": "b7925dcc76218397d0dc34563bc38d255f085feef3c5de4093deb24f389ebbb4",
+    "results_dgx_spark/full_overnight_verified/track2/probing/d2882b6e3ad574fa0c9515fe79fc45491dfa97ad753e3f8e9c746913817e76b4.json": "10b20d69a6058366fde333a1fd9edee55dfd67657cc0c7000b7ee6444a358438",
+    "results_dgx_spark/full_overnight_verified/track2/probing/c91de03de30d6eedd134786719cfa5b909b2d77cc50e3bff1f15369217fc82b3.json": "459702c757876c4be110a013644632587a70a1b385d679593a274204b7fdeee1",
+    "02_sciedit_env/calibration_profiles.json": "84a4b34fe5e55eb862a2b3ad5fe2dc9ec2b2de265a48aef0b502dc4eb43c7494",
+    "results_dgx_spark/full_overnight_verified/drafts/draft_receipt.json": "f0d9b43943478143670f7193cd5952d6afd8b14a085a30e77b791386adf011ad",
+    "results_dgx_spark/full_overnight_verified/training/sft/training_receipt.json": "27513bd17dbfdfa18ee3749213fd02fffd52f8b57a8a9a729dd91802a0227c22",
+    "results_dgx_spark/full_overnight_verified/training/arm1/training_receipt.json": "4f78fd62537931bbb5488bdf80207fbf8cc2309a1e72c6364bf784df0be63ada",
+    "results_dgx_spark/full_overnight_verified/training/arm2/training_receipt.json": "6b0f995696ba158281f931c8a1576331e056e8d459e2b4935c19d72361938fdb",
+    "results_dgx_spark/full_overnight_verified/training/arm3/training_receipt.json": "c58892afd8839992f35d4c58345154e0344aa580e6240a0fcc573643ad9c2161",
+    "results_dgx_spark/full_overnight_verified/run.log": "6d79dda8b0bcca1375c328974039fa3ffda75694a29a4cc9f5d94a57ee8a6023"
+  },
+  "blind_systems": {
+    "source_draft": "Source Draft",
+    "arm1": "Detector Proxy",
+    "arm2": "Short-Sentence + Lexical Ban",
+    "arm3": "SciEdit-RLVR"
+  },
+  "methods": [
+    "Intervals are percentile bootstrap limits. Identifiers are sorted before resampling. A common integer draw sequence preserves alignment across complete systems. Within-record changes and arm contrasts are calculated before resampling.",
+    "n is the design sample. n_valid is the contributing count. Blank numerical fields are unmeasured or inapplicable. Blind structural features require Gate 0 passage. Uniform scores require routing eligibility and flags require an available threshold. The run contains no source-draft detector observations.",
+    "Arm differences use matched nonmissing IDs and two-sided Wilcoxon signed-rank tests. All-zero differences receive p=1. The unpaired Mann-Whitney test compares the unseen and counterfactual passage distributions within system. P-values are unadjusted and passage-level tests do not adjust for repeat manuscripts.",
+    "Table S3 gives joint discipline and section strata within each blind cohort. S4 and S5 summarize every numeric score field. Table 2 selects shared scientific endpoints from S4, S5 and S6.",
+    "The document comparison resamples matched papers. Totals sum counts, peak memory takes the maximum, acceptance pools trace counts, and structural metrics average paper summaries. Signed-rank tests use the eight paper-level differences.",
+    "Table S7 averages layers within observation, then available sources within manuscript, then manuscripts. Four observations per prompt come from two held-out papers. n_valid counts contributing papers. Absent architecture-specific measurements are blank.",
+    "Training runtime is end-to-end trainer time including validation. Step durations difference first displayed elapsed times at successive steps, at whole-second resolution."
+  ]
+}
