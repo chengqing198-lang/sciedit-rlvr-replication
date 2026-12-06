@@ -1,0 +1,400 @@
+{
+  "source_tokens": 11206,
+  "status": "complete",
+  "peak_cuda_bytes": 82190496256,
+  "identity": {
+    "mode": "global",
+    "paper_id": "PMC5864095",
+    "manuscript_sha256": "8fd9b621e64a2824d796c2ac80c98e9491756e053007988c2daa3ea206a6c220"
+  },
+  "trace": [
+    {
+      "paragraph": 1,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 2,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 3,
+      "attempts": 3,
+      "fallback": false
+    },
+    {
+      "paragraph": 4,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 5,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 6,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 7,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 8,
+      "attempts": 3,
+      "fallback": false
+    },
+    {
+      "paragraph": 9,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 10,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 11,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 12,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 13,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 14,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 15,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 16,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 17,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 18,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 19,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 20,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 21,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 22,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 23,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 24,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 25,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 26,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 27,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 28,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 29,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 30,
+      "attempts": 3,
+      "fallback": false
+    },
+    {
+      "paragraph": 31,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 32,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 33,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 34,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 35,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 36,
+      "attempts": 3,
+      "fallback": false
+    },
+    {
+      "paragraph": 37,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 38,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 39,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 40,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 41,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 42,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 43,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 44,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 45,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 46,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 47,
+      "attempts": 3,
+      "fallback": false
+    },
+    {
+      "paragraph": 48,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 49,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 50,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 51,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 52,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 53,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 54,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 55,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 56,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 57,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 58,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 59,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 60,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 61,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 62,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 63,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 64,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 65,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 66,
+      "attempts": 1,
+      "fallback": false
+    },
+    {
+      "paragraph": 67,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 68,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 69,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 70,
+      "attempts": 2,
+      "fallback": false
+    },
+    {
+      "paragraph": 71,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 72,
+      "attempts": 3,
+      "fallback": true
+    },
+    {
+      "paragraph": 73,
+      "attempts": 3,
+      "fallback": true
+    }
+  ],
+  "metrics": {
+    "source": {
+      "macro": {
+        "full_order_inter_block_continuity": {
+          "mean_cosine_adj_15": 0.9737361113230387
+        }
+      }
+    },
+    "rewritten": {
+      "macro": {
+        "full_order_inter_block_continuity": {
+          "mean_cosine_adj_15": 0.9566104729970296
+        },
+        "v22_probability": 0.19438451081219388
+      },
+      "paper_mean": {
+        "anchor_conservation_rate": 1.0,
+        "dag_sink_in": 0.08107641861856595,
+        "hollow_tail_rate": 0.018518518518518517,
+        "mahalanobis_distance": 6.478587994501065
+      }
+    }
+  }
+}
